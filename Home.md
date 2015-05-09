@@ -5,6 +5,6 @@ YouTube Plus (codename Particle) is focused on providing an extended YouTube exp
 
 This software is currently being published as an add-on for Firefox, extension for Chrome and userscript for Greasemonkey, and Tampermonkey. At the moment no support will be provided outside these platforms.
 
-##[Software options](./Software-options)
+###[Software options](./Software-options)
 
-##[Report a problem](./Report-a-problem)
+###[Report a problem](./Report-a-problem)
