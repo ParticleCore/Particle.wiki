@@ -23,7 +23,7 @@ The word "software" includes the plugin, extension and userscript versions.
 ## Posting a new issue
 
 - Before posting a new issue make sure that your issue doesn't already exist, use the search box for this purpose.
- - Remember to search in the closed issues section as well, your issue might already have been addressed and fixed.
+ - Remember to search in the [closed issues section](https://github.com/ParticleCore/Particle/issues?q=is%3Aissue+is%3Aclosed) as well, your issue might already have been addressed and fixed.
 
 - Issues must be in English only, no other language will be accepted.
 
