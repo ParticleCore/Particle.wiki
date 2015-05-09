@@ -10,7 +10,7 @@ The word "software" includes the plugin, extension and userscript versions.
  - If the problem still persists then it is not related to the software. It might be caused by another software, browser setting or by the website itself
  - If the problem doesn't persist move to the next step
 
-- Disable all other software you might have running and restart the browser.
+- Disable all other software you might have running in your browser and restart the browser.
  - If the problem doesn't persist then it might not be related to the software, it is most likely being caused by a conflicting software. Enable each one individually until the issue returns, then proceed to the posting section
  - If the problem still persists move to the next step
 
