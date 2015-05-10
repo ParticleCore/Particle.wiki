@@ -1,8 +1,8 @@
-# Problem reporting instructions
+# Instructions for reporting a problem
 
 Before reporting please follow the troubleshooting guide first, it contains steps that will help you solving most of the problems that might not be related or directly related to the software.
 
-The word "software" includes the plugin, extension and userscript versions.
+The word "software" includes the add-on, extension and userscript versions.
 
 ## Troubleshooting
 
