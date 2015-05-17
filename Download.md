@@ -4,7 +4,7 @@
 
 ##Chrome
 
-#####Pending webstore payment
+#####Pending webstore payment. More info [here](https://support.google.com/chrome_webstore/answer/187591?hl=en)
 
 ##Userscript
 
