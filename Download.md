@@ -2,6 +2,10 @@
 
 #####[AMO](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)
 
+##Chrome
+
+#####Pending webstore payment
+
 ##Userscript
 
 #####[GitHub](https://github.com/ParticleCore/Particle/raw/master/src/Userscript/YouTubePlus.user.js)
