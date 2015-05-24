@@ -1,6 +1,6 @@
 ##Firefox
 
-#####[AMO](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)
+#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)
 
 ##Chrome
 
