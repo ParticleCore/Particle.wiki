@@ -55,12 +55,12 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 >[Enable blacklist](#blacklist_on)
 
 **Advanced options**
->[Autoplay](#adv_autoplay)
->[Repeat video](#adv_repeat)
->[Seek map](#adv_seek)
->[Open thumbnail](#adv_thumbnail)
->[Take screenshot](#adv_screenshot)
->[Sidebar mode](#adv_sidebar)
+>[Autoplay](#adv_autoplay)  
+>[Repeat video](#adv_repeat)  
+>[Seek map](#adv_seek)  
+>[Open thumbnail](#adv_thumbnail)  
+>[Take screenshot](#adv_screenshot)  
+>[Sidebar mode](#adv_sidebar)  
 >[Fullbrowser mode](#adv_fullbrowser)
 
 ###<a name="outside_ads"/>Disable advertisements outside the video page
