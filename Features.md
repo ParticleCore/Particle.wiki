@@ -191,7 +191,7 @@ When watching videos in theater mode the player will adjust itself to the max av
 
 ###<a name="fit_max_width"/>Fit to page max width
 
-When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum widtht the player is allowed to reach (default 1280px).
+When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach (default 1280px).
 
 ###<a name="progress_color"/>Progress bar color
 
