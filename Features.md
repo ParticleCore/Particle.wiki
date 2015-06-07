@@ -95,3 +95,7 @@ Show how long the video has been published
 Hide video details
 
 Auto expand video description
+
+**Blacklist**
+
+Enable blacklist
