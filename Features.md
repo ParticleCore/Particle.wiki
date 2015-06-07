@@ -55,94 +55,186 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 >[Enable blacklist](#blacklist_on)
 
 
-###<a name="outside_ads">Disable advertisements outside the video page
+###<a name="outside_ads"/>Disable advertisements outside the video page
 
-###<a name="logo_redirect">YouTube logo redirects to subscriptions
+Advertisements will no longer appear in the "What to watch", search results and channel pages.
 
-###<a name="sidebar_on">Enable sidebar mode
+###<a name="logo_redirect"/>YouTube logo redirects to subscriptions
 
-###<a name="remove_autoplay">Remove autoplay up next
+When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.
 
-###<a name="spf_off">Disable SPF
+###<a name="sidebar_on"/>Enable sidebar mode
 
-###<a name="channel_page">Default channel page
+A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in sidebar mode.
 
-###<a name="sub_grid">Grid layout in subscriptions
+###<a name="remove_autoplay"/>Remove autoplay up next
 
-###<a name="search_grid">Grid layout in search results
+The autoplay up next suggested video feature will be removed. This feature shouldn't be confused with playlist autoplay.
 
-###<a name="blue_box">Improved blue notification box
+###<a name="spf_off"/>Disable SPF
 
-###<a name="hovercards_off">Disable hovercards
+SPF ([Structured Page Fragments](https://github.com/youtube/spfjs)) will be disabled. This feature is most commonly known by the red loading bar that appears on the top of YouTube when changing pages and is used to provide a faster and less bandwidth consuming navigation for the user, turning it off will make YouTube pages open like new pages during navigation.
 
-###<a name="feed_titles">Compact titles in feeds
+###<a name="channel_page"/>Default channel page
 
-###<a name="blue_glow">Remove blue glow around clicked buttons
+Depending on your choice, clicking on a channel or username link in YouTube will allow you to go directly to a specific section of their channel instead of the main Home channel page.
 
-###<a name="hide_footer">Hide footer
+###<a name="sub_grid"/>Grid layout in subscriptions
 
-###<a name="hide_recom_sidebar">Hide recommended channels sidebar
+Your subscription feed list will change into a grid layout which users might prefer due to being more compact and simple.
 
-###<a name="hide_search_sidebar">Hide search results sidebar
+###<a name="search_grid"/>Grid layout in search results
 
-###<a name="hide_channel_sidebar">Hide channel sidebar
+Your search results list will change into a grid layout which users might prefer due to being more compact and simple.
 
-###<a name="video_ads">Disable advertisements in the video page
+###<a name="blue_box"/>Improved blue notification box
 
-###<a name="subs_ads_on">Enable advertisements only in videos from subscribed channels
+The blue notification box that usually appears on the top left area of YouTube whenever add or remove videos to a playlist will become flushed with the search field, resulting in a more pleasant experience.
 
-###<a name="floating_player">Player always visible when reading comments
+###<a name="hovercards_off"/>Disable hovercards
 
-###<a name="video_autoplay">Autoplay videos
+Hovering channel or username links in YouTube will no longer display an hovercard which contains different information related to the respective channel.
 
-###<a name="subtitles_off">Disable subtitles
+###<a name="feed_titles"/>Compact titles in feeds
 
-###<a name="annotations_off">Disable annotations
+Litles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
 
-###<a name="share_panel_off">Disable share panel when video ends
+###<a name="blue_glow"/>Remove blue glow around clicked buttons
 
-###<a name="remember_volume">Memorize audio volume
+The common blue glow around active elements (usually used by users that navigate in YouTube with a non-pointer device, such as a remote or keyboard) will no longer appear.
 
-###<a name="remember_mode">Memorize player mode
+###<a name="hide_footer"/>Hide footer
 
-###<a name="wheel_volume">Change volume with mouse wheel
+The bottom section of YouTube will no longer be visible resulting in a less cluttered look.
 
-###<a name="dash_off">Disable DASH playback
+###<a name="hide_recom_sidebar"/>Hide recommended channels sidebar
 
-###<a name="default_quality">Default video quality
+The sidebar in the subscriptions page will no longer appear.
 
-###<a name="hide_controls">Hide player controls
+###<a name="hide_search_sidebar"/>Hide search results sidebar
 
-###<a name="dynamic_size_off">Disable dynamic player size in default view
+The sidebar in search results' pages will no longer appear.
 
-###<a name="fit_to_page">Fit to page in theater mode
+###<a name="hide_channel_sidebar"/>Hide channel sidebar
 
-###<a name="fit_max_width">Fit to page max width
+The sidebar in channels' pages will no longer appear.
 
-###<a name="progress_color">Progress bar color
+###<a name="video_ads"/>Disable advertisements in the video page
 
-###<a name="control_color">Control bar color
+Advertisement will no longer appear in the video pages, including video ads.
 
-###<a name="separate_playlist">Separate playlist from player
+###<a name="subs_ads_on"/>Enable advertisements only in videos from subscribed channels
 
-###<a name="playlist_autoplay">Enable playlist autoplay control
+Advertisement will be allowed only for videos belonging to channels that you are subscribed to.
 
-###<a name="playlist_reverse">Enable reverse playlist control
+###<a name="floating_player"/>Player always visible when reading comments
 
-###<a name="comments">Comment section
+Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.
 
-###<a name="sidebar_align">Sidebar mode alignment
+###<a name="video_autoplay"/>Autoplay videos
 
-###<a name="video_title">Compact title in video description
+Videos will play automatically whenever you open a new video or visit channel pages that contain trailer videos.
 
-###<a name="labelless_buttons">Short video description buttons
+###<a name="subtitles_off"/>Disable subtitles
 
-###<a name="upload_counter">Show link with number of uploaded videos
+Subtitles will no longer be displayed automatically or (in some cases) not at all.
 
-###<a name="relative_upload_time">Show how long the video has been published
+###<a name="annotations_off"/>Disable annotations
 
-###<a name="hide_video_details">Hide video details
+Annotations will be off by default.
 
-###<a name="expand_description">Auto expand video description
+###<a name="share_panel_off"/>Disable share panel when video ends
 
-###<a name="blacklist_on">Enable blacklist
+The share panel will no longer open automatically whenever the video stops playing.
+
+###<a name="remember_volume"/>Memorize audio volume
+
+Videos will remember the volume setting you last changed to.
+
+###<a name="remember_mode"/>Memorize player mode
+
+The last player mode you used (theater or normal) will persist whenever you return to YouTube.
+
+###<a name="wheel_volume"/>Change volume with mouse wheel
+
+Use your mouse wheel to increase or decrease the video volume in steps of 10 up to the max of 100 volume setting.
+
+###<a name="dash_off"/>Disable DASH playback
+
+DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allow YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below.
+
+###<a name="default_quality"/>Default video quality
+
+Set your preferred video quality and the player will load by default the selected quality or closest to it if not available, except in the new transparent player which doesn't appear to behave the same way when the chosen quality does not exist.
+
+###<a name="hide_controls"/>Hide player controls
+
+Controls will automatically hide in the default YouTube player.
+
+###<a name="dynamic_size_off"/>Disable dynamic player size in default view
+
+When watching videos in normal mode, the player and page will no longer increase according to the size of the browser, instead they will stay at the smallest size as per the old behavior.
+
+###<a name="fit_to_page"/>Fit to page in theater mode
+
+When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width (default 1280px).
+
+###<a name="fit_max_width"/>Fit to page max width
+
+When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum widtht the player is allowed to reach (default 1280px).
+
+###<a name="progress_color"/>Progress bar color
+
+The progress bar color will change colors according to the selected option.
+
+###<a name="control_color"/>Control bar color
+
+The control bar color will change colors according to the selected option.
+
+###<a name="separate_playlist"/>Separate playlist from player
+
+While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead with will be more inline with the recommended videos sidebar.
+
+###<a name="playlist_autoplay"/>Enable playlist autoplay control
+
+A button will appear in playlists wich will allow you to control wether or not the playlist should play the next video when the current one ends.
+
+###<a name="playlist_reverse"/>Enable reverse playlist control
+
+A button will appear in playlists which will allow you to reverse the order of the current playlist.
+
+###<a name="comments"/>Comment section
+
+Depending on the user choice, the comment section will either be hidden (can become visible via a button provided in its place) or completely removed, if the user wants YouTube to use as less resources as possible.
+
+###<a name="sidebar_align"/>Sidebar mode alignment
+
+Depending on your choice, whenever you open a video in sidebar mode it will align on your monitor (or not) according to your choice.
+
+###<a name="video_title"/>Compact title in video description
+
+Extensive video titles will not break into new lines, instead the excess will be hidden and replaced by three dots (...) which will indicate when a title is longer than the visible text.
+
+###<a name="labelless_buttons"/>Short video description buttons
+
+The buttons present in the video header box (Add to, Share and More actions) will no longer show any labels.
+
+###<a name="upload_counter"/>Show link with number of uploaded videos
+
+A return of an old YouTube feature; when enabled the number of uploaded videos of the current video author will display in front of his name as a link directed to the video page whenever possible.
+
+###<a name="relative_upload_time"/>Show how long the video has been published
+
+A relative posting time will appear whenever possible in front of the published timestamp present in the video description box, making it more easier to know how long ago the video has been uploaded.
+
+###<a name="hide_video_details"/>Hide video details
+
+The video description box will be hidden.
+
+###<a name="expand_description"/>Auto expand video description
+
+The video description box will automatically be expanded.
+
+###<a name="blacklist_on"/>Enable blacklist
+
+A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit the your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist.
