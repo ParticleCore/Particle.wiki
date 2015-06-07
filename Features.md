@@ -54,7 +54,7 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 **Blacklist**
 >[Enable blacklist](#blacklist_on)
 
-**Advanced options**
+**Advanced options** (only located below the video player)
 >[Autoplay](#adv_autoplay)  
 >[Repeat video](#adv_repeat)  
 >[Seek map](#adv_seek)  
