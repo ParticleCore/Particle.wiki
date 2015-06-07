@@ -54,100 +54,95 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 **Blacklist**
 >[Enable blacklist](#blacklist_on)
 
-**General**
 
-Disable advertisements outside the video page
+###<a name="outside_ads">Disable advertisements outside the video page
 
-YouTube logo redirects to subscriptions
+###<a name="logo_redirect">YouTube logo redirects to subscriptions
 
-Enable sidebar mode
+###<a name="sidebar_on">Enable sidebar mode
 
-Remove autoplay up next
+###<a name="remove_autoplay">Remove autoplay up next
 
-Disable SPF
+###<a name="spf_off">Disable SPF
 
-Default channel page
+###<a name="channel_page">Default channel page
 
-Grid layout in subscriptions
+###<a name="sub_grid">Grid layout in subscriptions
 
-Grid layout in search results
+###<a name="search_grid">Grid layout in search results
 
-Improved blue notification box
+###<a name="blue_box">Improved blue notification box
 
-Disable hovercards
+###<a name="hovercards_off">Disable hovercards
 
-Compact titles in feeds
+###<a name="feed_titles">Compact titles in feeds
 
-Remove blue glow around clicked buttons
+###<a name="blue_glow">Remove blue glow around clicked buttons
 
-Hide footer
+###<a name="hide_footer">Hide footer
 
-Hide recommended channels sidebar
+###<a name="hide_recom_sidebar">Hide recommended channels sidebar
 
-Hide search results sidebar
+###<a name="hide_search_sidebar">Hide search results sidebar
 
-Hide channel sidebar
+###<a name="hide_channel_sidebar">Hide channel sidebar
 
-**Video**
+###<a name="video_ads">Disable advertisements in the video page
 
-Disable advertisements in the video page
+###<a name="subs_ads_on">Enable advertisements only in videos from subscribed channels
 
-Enable advertisements only in videos from subscribed channels
+###<a name="floating_player">Player always visible when reading comments
 
-Player always visible when reading comments
+###<a name="video_autoplay">Autoplay videos
 
-Autoplay videos
+###<a name="subtitles_off">Disable subtitles
 
-Disable subtitles
+###<a name="annotations_off">Disable annotations
 
-Disable annotations
+###<a name="share_panel_off">Disable share panel when video ends
 
-Disable share panel when video ends
+###<a name="remember_volume">Memorize audio volume
 
-Memorize audio volume
+###<a name="remember_mode">Memorize player mode
 
-Memorize player mode
+###<a name="wheel_volume">Change volume with mouse wheel
 
-Change volume with mouse wheel
+###<a name="dash_off">Disable DASH playback
 
-Disable DASH playback
+###<a name="default_quality">Default video quality
 
-Default video quality
+###<a name="hide_controls">Hide player controls
 
-Hide player controls
+###<a name="dynamic_size_off">Disable dynamic player size in default view
 
-Disable dynamic player size in default view
+###<a name="fit_to_page">Fit to page in theater mode
 
-Fit to page in theater mode
+###<a name="fit_max_width">Fit to page max width
 
-Fit to page max width
+###<a name="progress_color">Progress bar color
 
-Progress bar color
+###<a name="control_color">Control bar color
 
-Control bar color
+###<a name="separate_playlist">Separate playlist from player
 
-Separate playlist from player
+###<a name="playlist_autoplay">Enable playlist autoplay control
 
-Enable playlist autoplay control
+###<a name="playlist_reverse">Enable reverse playlist control
 
-Enable reverse playlist control
+###<a name="comments">Comment section
 
-Comment section
+###<a name="sidebar_align">Sidebar mode alignment
 
-Sidebar mode alignment
+###<a name="video_title">Compact title in video description
 
-Compact title in video description
+###<a name="labelless_buttons">Short video description buttons
 
-Short video description buttons
+###<a name="upload_counter">Show link with number of uploaded videos
 
-Show link with number of uploaded videos
+###<a name="relative_upload_time">Show how long the video has been published
 
-Show how long the video has been published
+###<a name="hide_video_details">Hide video details
 
-Hide video details
+###<a name="expand_description">Auto expand video description
 
-Auto expand video description
-
-**Blacklist**
-
-Enable blacklist
+###<a name="blacklist_on">Enable blacklist
