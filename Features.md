@@ -36,24 +36,62 @@ Hide search results sidebar
 
 Hide channel sidebar
 
-**Layout**
+**Video**
 
-Grid layout in subscriptions
+Disable advertisements in the video page
 
-Grid layout in search results
+Enable advertisements only in videos from subscribed channels
 
-Improved blue notification box
+Player always visible when reading comments
 
-Disable hovercards
+Autoplay videos
 
-Compact titles in feeds
+Disable subtitles
 
-Remove blue glow around clicked buttons
+Disable annotations
 
-Hide footer
+Disable share panel when video ends
 
-Hide recommended channels sidebar
+Memorize audio volume
 
-Hide search results sidebar
+Memorize player mode
 
-Hide channel sidebar
+Change volume with mouse wheel
+
+Disable DASH playback
+
+Default video quality
+
+Hide player controls
+
+Disable dynamic player size in default view
+
+Fit to page in theater mode
+
+Fit to page max width
+
+Progress bar color
+
+Control bar color
+
+Separate playlist from player
+
+Enable playlist autoplay control
+
+Enable reverse playlist control
+
+Comment section
+
+Sidebar mode alignment
+
+Compact title in video description
+
+Short video description buttons
+
+Show link with number of uploaded videos
+
+Show how long the video has been published
+
+Hide video details
+
+Auto expand video description
