@@ -171,7 +171,7 @@ Use your mouse wheel to increase or decrease the video volume in steps of 10 up 
 
 ###<a name="dash_off"/>Disable DASH playback
 
-DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allow YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below.
+DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allowing YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below.
 
 ###<a name="default_quality"/>Default video quality
 
