@@ -63,6 +63,8 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 >[Sidebar mode](#adv_sidebar)  
 >[Fullbrowser mode](#adv_fullbrowser)
 
+---------------------
+
 ###<a name="outside_ads"/>Disable advertisements outside the video page
 
 Advertisements will no longer appear in the "What to watch", search results and channel pages.
