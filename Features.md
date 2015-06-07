@@ -54,6 +54,14 @@ THIS PAGE IS STILL UNDER CONSTRUCTION
 **Blacklist**
 >[Enable blacklist](#blacklist_on)
 
+**Advanced options**
+>[Autoplay](#adv_autoplay)
+>[Repeat video](#adv_repeat)
+>[Seek map](#adv_seek)
+>[Open thumbnail](#adv_thumbnail)
+>[Take screenshot](#adv_screenshot)
+>[Sidebar mode](#adv_sidebar)
+>[Fullbrowser mode](#adv_fullbrowser)
 
 ###<a name="outside_ads"/>Disable advertisements outside the video page
 
@@ -238,3 +246,31 @@ The video description box will automatically be expanded.
 ###<a name="blacklist_on"/>Enable blacklist
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit the your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist.
+
+###<a name="adv_autoplay"/>Autoplay
+
+Control wether the videos should play automatically when their page is opened
+
+###<a name="adv_repeat"/>Repeat video
+
+Make videos play again when they reach the end
+
+###<a name="adv_seek"/>Seek map
+
+Whenever available, a map containing images of the video at certain times will appear in the video allowing you to jump to a specific moment by clicking on the respective image at that time.
+
+###<a name="adv_thumbnail"/>Open thumbnail
+
+Opens the video thumbnail image in a new window.
+
+###<a name="adv_screenshot"/>Take screenshot
+
+While the video is playing, an image taken from the video at the moment the button was pressed will appear on the bottom right corner which you can right-click and choose to save it on your computer. The image quality is directly related to the current video quality you have selected, the higher the quality, the bigger the screenshot is.
+
+###<a name="adv_sidebar"/>Sidebar mode
+
+Allows you to open the current video or playlist in sidebar mode
+
+###<a name="adv_fullbrowser"/>Fullbrowser mode
+
+Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends or the user presses the Esc key the player will return to its normal size.
