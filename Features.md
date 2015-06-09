@@ -67,6 +67,10 @@
 
 Advertisements will no longer appear in the "What to watch", search results and channel pages.
 
+![Watch page ads](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/watch%20page%20ads.png)
+
+![Search page ads](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20page%20ads.png)
+
 ###<a name="logo_redirect"/>YouTube logo redirects to subscriptions
 
 When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.
@@ -74,6 +78,8 @@ When you click on the YouTube logo (usually located on the top left corner of th
 ###<a name="sidebar_on"/>Enable sidebar mode
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in sidebar mode.
+
+![Sidebar mode](https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20sidebar.png)
 
 ###<a name="remove_autoplay"/>Remove autoplay up next
 
