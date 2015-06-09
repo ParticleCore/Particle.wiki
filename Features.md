@@ -289,7 +289,7 @@ A button will appear in playlists which will allow you to reverse the order of t
 ###<a name="comments"/>Comment section
 
 Depending on the user choice, the comment section will either be hidden (can become visible via a button provided in its place) or completely removed, if the user wants YouTube to use as less resources as possible.  
-
+![Comment section](https://github.com/ParticleCore/Particle/raw/gh-pages/images/comment%20section.png)
 -
 
 ###<a name="sidebar_align"/>Sidebar mode alignment
@@ -301,7 +301,7 @@ Depending on your choice, whenever you open a video in sidebar mode it will alig
 ###<a name="video_title"/>Compact title in video description
 
 Extensive video titles will not break into new lines, instead the excess will be hidden and replaced by three dots (...) which will indicate when a title is longer than the visible text.  
-
+![Compact video titles](https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20video%20titles.png)
 -
 
 ###<a name="labelless_buttons"/>Short video description buttons
