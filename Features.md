@@ -85,6 +85,8 @@ A new button will appear whenever you move your mouse over video thumbnails. Cli
 
 The autoplay up next suggested video feature will be removed. This feature shouldn't be confused with playlist autoplay.
 
+![Remove autoplay up next](https://github.com/ParticleCore/Particle/raw/gh-pages/images/remove%20autoplay%20up%20next.png)
+
 ###<a name="spf_off"/>Disable SPF
 
 SPF ([Structured Page Fragments](https://github.com/youtube/spfjs)) will be disabled. This feature is most commonly known by the red loading bar that appears on the top of YouTube when changing pages and is used to provide a faster and less bandwidth consuming navigation for the user, turning it off will make YouTube pages open like new pages during navigation.
@@ -97,33 +99,49 @@ Depending on your choice, clicking on a channel or username link in YouTube will
 
 Your subscription feed list will change into a grid layout which users might prefer due to being more compact and simple.
 
+![Grid subscriptions](https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20grid.png)
+
 ###<a name="search_grid"/>Grid layout in search results
 
 Your search results list will change into a grid layout which users might prefer due to being more compact and simple.
+
+![Grid search results](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20results%20grid.png)
 
 ###<a name="blue_box"/>Improved blue notification box
 
 The blue notification box that usually appears on the top left area of YouTube whenever add or remove videos to a playlist will become flushed with the search field, resulting in a more pleasant experience.
 
+![Notification box](https://github.com/ParticleCore/Particle/raw/gh-pages/images/notification%20box.png)
+
 ###<a name="hovercards_off"/>Disable hovercards
 
 Hovering channel or username links in YouTube will no longer display an hovercard which contains different information related to the respective channel.
+
+![Hovercards](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hovercards.png)
 
 ###<a name="feed_titles"/>Compact titles in feeds
 
 Litles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
 
+![Compact feed titles](https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20feed%20titles.png)
+
 ###<a name="blue_glow"/>Remove blue glow around clicked buttons
 
 The common blue glow around active elements (usually used by users that navigate in YouTube with a non-pointer device, such as a remote or keyboard) will no longer appear.
+
+![Blue glow](https://github.com/ParticleCore/Particle/raw/gh-pages/images/blue%20glow.png)
 
 ###<a name="hide_footer"/>Hide footer
 
 The bottom section of YouTube will no longer be visible resulting in a less cluttered look.
 
+![Hide footer](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20footer.png)
+
 ###<a name="hide_recom_sidebar"/>Hide recommended channels sidebar
 
 The sidebar in the subscriptions page will no longer appear.
+
+![Hide recommended sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20recommended%20sidebar.png)
 
 ###<a name="hide_search_sidebar"/>Hide search results sidebar
 
