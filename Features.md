@@ -235,19 +235,19 @@ Set your preferred video quality and the player will load by default the selecte
 ###<a name="hide_controls"/>Hide player controls
 
 Controls will automatically hide in the default YouTube player.  
-
+![Hide controls](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20controls.png)
 -
 
 ###<a name="dynamic_size_off"/>Disable dynamic player size in default view
 
 When watching videos in normal mode, the player and page will no longer increase according to the size of the browser, instead they will stay at the smallest size as per the old behavior.  
-
+![Dynamic size](https://github.com/ParticleCore/Particle/raw/gh-pages/images/dynamic%20size.png)
 -
 
 ###<a name="fit_to_page"/>Fit to page in theater mode
 
 When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width (default 1280px).  
-
+![Fit to page](https://github.com/ParticleCore/Particle/raw/gh-pages/images/fit%20to%20page.png)
 -
 
 ###<a name="fit_max_width"/>Fit to page max width
@@ -259,31 +259,31 @@ When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this opt
 ###<a name="progress_color"/>Progress bar color
 
 The progress bar color in the default player will change colors according to the selected option.  
-
+![Progress color](https://github.com/ParticleCore/Particle/raw/gh-pages/images/progress%20color.png)
 -
 
 ###<a name="control_color"/>Control bar color
 
 The control bar color in the default player will change colors according to the selected option.  
-
+![Controls color](https://github.com/ParticleCore/Particle/blob/gh-pages/images/controls%20color.png)
 -
 
 ###<a name="separate_playlist"/>Separate playlist from player
 
 While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead with will be more inline with the recommended videos sidebar.  
-
+![Separate playlist](https://github.com/ParticleCore/Particle/raw/gh-pages/images/separate%20playlist.png)
 -
 
 ###<a name="playlist_autoplay"/>Enable playlist autoplay control
 
 A button will appear in playlists wich will allow you to control wether or not the playlist should play the next video when the current one ends.  
-
+![Playlist autoplay](https://github.com/ParticleCore/Particle/raw/gh-pages/images/playlist%20autoplay.png)
 -
 
 ###<a name="playlist_reverse"/>Enable reverse playlist control
 
 A button will appear in playlists which will allow you to reverse the order of the current playlist.  
-
+![Reverse playlist](https://github.com/ParticleCore/Particle/raw/gh-pages/images/reverse%20playlist.png)
 -
 
 ###<a name="comments"/>Comment section
