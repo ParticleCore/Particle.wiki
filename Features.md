@@ -61,7 +61,7 @@
 >[Sidebar mode](#adv_sidebar)  
 >[Fullbrowser mode](#adv_fullbrowser)
 
----------------------
+-
 
 ###<a name="outside_ads"/>Disable advertisements outside the video page
 
@@ -69,232 +69,327 @@ Advertisements will no longer appear in the "What to watch", search results and 
 
 ![Watch page ads](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/watch%20page%20ads.png)
 
-![Search page ads](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20page%20ads.png)
+![Search page ads](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20page%20ads.png)  
+-
 
 ###<a name="logo_redirect"/>YouTube logo redirects to subscriptions
 
-When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.
+When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.  
+
+-
 
 ###<a name="sidebar_on"/>Enable sidebar mode
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in sidebar mode.
 
-![Sidebar mode](https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20sidebar.png)
+![Sidebar mode](https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20sidebar.png)  
+-
 
 ###<a name="remove_autoplay"/>Remove autoplay up next
 
 The autoplay up next suggested video feature will be removed. This feature shouldn't be confused with playlist autoplay.
 
-![Remove autoplay up next](https://github.com/ParticleCore/Particle/raw/gh-pages/images/remove%20autoplay%20up%20next.png)
+![Remove autoplay up next](https://github.com/ParticleCore/Particle/raw/gh-pages/images/remove%20autoplay%20up%20next.png)  
+-
 
 ###<a name="spf_off"/>Disable SPF
 
-SPF ([Structured Page Fragments](https://github.com/youtube/spfjs)) will be disabled. This feature is most commonly known by the red loading bar that appears on the top of YouTube when changing pages and is used to provide a faster and less bandwidth consuming navigation for the user, turning it off will make YouTube pages open like new pages during navigation.
+SPF ([Structured Page Fragments](https://github.com/youtube/spfjs)) will be disabled. This feature is most commonly known by the red loading bar that appears on the top of YouTube when changing pages and is used to provide a faster and less bandwidth consuming navigation for the user, turning it off will make YouTube pages open like new pages during navigation.  
+
+-
 
 ###<a name="channel_page"/>Default channel page
 
-Depending on your choice, clicking on a channel or username link in YouTube will allow you to go directly to a specific section of their channel instead of the main Home channel page.
+Depending on your choice, clicking on a channel or username link in YouTube will allow you to go directly to a specific section of their channel instead of the main Home channel page.  
+
+-
 
 ###<a name="sub_grid"/>Grid layout in subscriptions
 
 Your subscription feed list will change into a grid layout which users might prefer due to being more compact and simple.
 
-![Grid subscriptions](https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20grid.png)
+![Grid subscriptions](https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20grid.png)  
+-
 
 ###<a name="search_grid"/>Grid layout in search results
 
 Your search results list will change into a grid layout which users might prefer due to being more compact and simple.
 
-![Grid search results](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20results%20grid.png)
+![Grid search results](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20results%20grid.png)  
+-
 
 ###<a name="blue_box"/>Improved blue notification box
 
 The blue notification box that usually appears on the top left area of YouTube whenever add or remove videos to a playlist will become flushed with the search field, resulting in a more pleasant experience.
 
-![Notification box](https://github.com/ParticleCore/Particle/raw/gh-pages/images/notification%20box.png)
+![Notification box](https://github.com/ParticleCore/Particle/raw/gh-pages/images/notification%20box.png)  
+-
 
 ###<a name="hovercards_off"/>Disable hovercards
 
 Hovering channel or username links in YouTube will no longer display an hovercard which contains different information related to the respective channel.
 
-![Hovercards](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hovercards.png)
+![Hovercards](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hovercards.png)  
+-
 
 ###<a name="feed_titles"/>Compact titles in feeds
 
 Litles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
 
-![Compact feed titles](https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20feed%20titles.png)
+![Compact feed titles](https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20feed%20titles.png)  
+-
 
 ###<a name="blue_glow"/>Remove blue glow around clicked buttons
 
 The common blue glow around active elements (usually used by users that navigate in YouTube with a non-pointer device, such as a remote or keyboard) will no longer appear.
 
-![Blue glow](https://github.com/ParticleCore/Particle/raw/gh-pages/images/blue%20glow.png)
+![Blue glow](https://github.com/ParticleCore/Particle/raw/gh-pages/images/blue%20glow.png)  
+-
 
 ###<a name="hide_footer"/>Hide footer
 
 The bottom section of YouTube will no longer be visible resulting in a less cluttered look.
 
-![Hide footer](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20footer.png)
+![Hide footer](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20footer.png)  
+-
 
 ###<a name="hide_recom_sidebar"/>Hide recommended channels sidebar
 
 The sidebar in the subscriptions page will no longer appear.
 
-![Hide recommended sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20recommended%20sidebar.png)
+![Hide recommended sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20recommended%20sidebar.png)  
+-
 
 ###<a name="hide_search_sidebar"/>Hide search results sidebar
 
-The sidebar in search results' pages will no longer appear.
+The sidebar in search results' pages will no longer appear.  
+
+-
 
 ###<a name="hide_channel_sidebar"/>Hide channel sidebar
 
-The sidebar in channels' pages will no longer appear.
+The sidebar in channels' pages will no longer appear.  
+
+-
 
 ###<a name="video_ads"/>Disable advertisements in the video page
 
-Advertisement will no longer appear in the video pages, including video ads.
+Advertisement will no longer appear in the video pages, including video ads.  
+
+-
 
 ###<a name="subs_ads_on"/>Enable advertisements only in videos from subscribed channels
 
-Advertisement will be allowed only for videos belonging to channels that you are subscribed to.
+Advertisement will be allowed only for videos belonging to channels that you are subscribed to.  
+
+-
 
 ###<a name="floating_player"/>Player always visible when reading comments
 
-Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.
+Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.  
+
+-
 
 ###<a name="video_autoplay"/>Autoplay videos
 
-Videos will play automatically whenever you open a new video or visit channel pages that contain trailer videos.
+Videos will play automatically whenever you open a new video or visit channel pages that contain trailer videos.  
+
+-
 
 ###<a name="subtitles_off"/>Disable subtitles
 
-Subtitles will no longer be displayed automatically or (in some cases) not at all.
+Subtitles will no longer be displayed automatically or (in some cases) not at all.  
+
+-
 
 ###<a name="annotations_off"/>Disable annotations
 
-Annotations will be off by default.
+Annotations will be off by default.  
+
+-
 
 ###<a name="share_panel_off"/>Disable share panel when video ends
 
-The share panel will no longer open automatically whenever the video stops playing.
+The share panel will no longer open automatically whenever the video stops playing.  
+
+-
 
 ###<a name="remember_volume"/>Memorize audio volume
 
-Videos will remember the volume setting you last changed to.
+Videos will remember the volume setting you last changed to.  
+
+-
 
 ###<a name="remember_mode"/>Memorize player mode
 
-The last player mode you used (theater or normal) will persist whenever you return to YouTube.
+The last player mode you used (theater or normal) will persist whenever you return to YouTube.  
+
+-
 
 ###<a name="wheel_volume"/>Change volume with mouse wheel
 
-Use your mouse wheel to increase or decrease the video volume in steps of 10 up to the max of 100 volume setting.
+Use your mouse wheel to increase or decrease the video volume in steps of 10 up to the max of 100 volume setting.  
+
+-
 
 ###<a name="dash_off"/>Disable DASH playback
 
-DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allowing YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below.
+DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allowing YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below.  
+
+-
 
 ###<a name="default_quality"/>Default video quality
 
-Set your preferred video quality and the player will load by default the selected quality or closest to it if not available, except in the new transparent player which doesn't appear to behave the same way when the chosen quality does not exist.
+Set your preferred video quality and the player will load by default the selected quality or closest to it if not available, except in the new transparent player which doesn't appear to behave the same way when the chosen quality does not exist.  
+
+-
 
 ###<a name="hide_controls"/>Hide player controls
 
-Controls will automatically hide in the default YouTube player.
+Controls will automatically hide in the default YouTube player.  
+
+-
 
 ###<a name="dynamic_size_off"/>Disable dynamic player size in default view
 
-When watching videos in normal mode, the player and page will no longer increase according to the size of the browser, instead they will stay at the smallest size as per the old behavior.
+When watching videos in normal mode, the player and page will no longer increase according to the size of the browser, instead they will stay at the smallest size as per the old behavior.  
+
+-
 
 ###<a name="fit_to_page"/>Fit to page in theater mode
 
-When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width (default 1280px).
+When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width (default 1280px).  
+
+-
 
 ###<a name="fit_max_width"/>Fit to page max width
 
-When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach (default 1280px).
+When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach (default 1280px).  
+
+-
 
 ###<a name="progress_color"/>Progress bar color
 
-The progress bar color will change colors according to the selected option.
+The progress bar color will change colors according to the selected option.  
+
+-
 
 ###<a name="control_color"/>Control bar color
 
-The control bar color will change colors according to the selected option.
+The control bar color will change colors according to the selected option.  
+
+-
 
 ###<a name="separate_playlist"/>Separate playlist from player
 
-While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead with will be more inline with the recommended videos sidebar.
+While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead with will be more inline with the recommended videos sidebar.  
+
+-
 
 ###<a name="playlist_autoplay"/>Enable playlist autoplay control
 
-A button will appear in playlists wich will allow you to control wether or not the playlist should play the next video when the current one ends.
+A button will appear in playlists wich will allow you to control wether or not the playlist should play the next video when the current one ends.  
+
+-
 
 ###<a name="playlist_reverse"/>Enable reverse playlist control
 
-A button will appear in playlists which will allow you to reverse the order of the current playlist.
+A button will appear in playlists which will allow you to reverse the order of the current playlist.  
+
+-
 
 ###<a name="comments"/>Comment section
 
-Depending on the user choice, the comment section will either be hidden (can become visible via a button provided in its place) or completely removed, if the user wants YouTube to use as less resources as possible.
+Depending on the user choice, the comment section will either be hidden (can become visible via a button provided in its place) or completely removed, if the user wants YouTube to use as less resources as possible.  
+
+-
 
 ###<a name="sidebar_align"/>Sidebar mode alignment
 
-Depending on your choice, whenever you open a video in sidebar mode it will align on your monitor (or not) according to your choice.
+Depending on your choice, whenever you open a video in sidebar mode it will align on your monitor (or not) according to your choice.  
+
+-
 
 ###<a name="video_title"/>Compact title in video description
 
-Extensive video titles will not break into new lines, instead the excess will be hidden and replaced by three dots (...) which will indicate when a title is longer than the visible text.
+Extensive video titles will not break into new lines, instead the excess will be hidden and replaced by three dots (...) which will indicate when a title is longer than the visible text.  
+
+-
 
 ###<a name="labelless_buttons"/>Short video description buttons
 
-The buttons present in the video header box (Add to, Share and More actions) will no longer show any labels.
+The buttons present in the video header box (Add to, Share and More actions) will no longer show any labels.  
+
+-
 
 ###<a name="upload_counter"/>Show link with number of uploaded videos
 
-A return of an old YouTube feature; when enabled the number of uploaded videos of the current video author will display in front of his name as a link directed to the video page whenever possible.
+A return of an old YouTube feature; when enabled the number of uploaded videos of the current video author will display in front of his name as a link directed to the video page whenever possible.  
+
+-
 
 ###<a name="relative_upload_time"/>Show how long the video has been published
 
-A relative posting time will appear whenever possible in front of the published timestamp present in the video description box, making it more easier to know how long ago the video has been uploaded.
+A relative posting time will appear whenever possible in front of the published timestamp present in the video description box, making it more easier to know how long ago the video has been uploaded.  
+
+-
 
 ###<a name="hide_video_details"/>Hide video details
 
-The video description box will be hidden.
+The video description box will be hidden.  
+
+-
 
 ###<a name="expand_description"/>Auto expand video description
 
-The video description box will automatically be expanded.
+The video description box will automatically be expanded.  
+
+-
 
 ###<a name="blacklist_on"/>Enable blacklist
 
-A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit the your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist.
+A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit the your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist.  
+
+-
 
 ###<a name="adv_autoplay"/>Autoplay
 
-Control wether the videos should play automatically when their page is opened
+Control wether the videos should play automatically when their page is opened.  
+
+-
 
 ###<a name="adv_repeat"/>Repeat video
 
-Make videos play again when they reach the end
+Make videos play again when they reach the end.  
+
+-
 
 ###<a name="adv_seek"/>Seek map
 
-Whenever available, a map containing images of the video at certain times will appear in the video allowing you to jump to a specific moment by clicking on the respective image at that time.
+Whenever available, a map containing images of the video at certain times will appear in the video allowing you to jump to a specific moment by clicking on the respective image at that time.  
+
+-
 
 ###<a name="adv_thumbnail"/>Open thumbnail
 
-Opens the video thumbnail image in a new window.
+Opens the video thumbnail image in a new window.  
+
+-
 
 ###<a name="adv_screenshot"/>Take screenshot
 
-While the video is playing, an image taken from the video at the moment the button was pressed will appear on the bottom right corner which you can right-click and choose to save it on your computer. The image quality is directly related to the current video quality you have selected, the higher the quality, the bigger the screenshot is. To close the image press the button located on the bottom right corner of the screenshot.
+While the video is playing, an image taken from the video at the moment the button was pressed will appear on the bottom right corner which you can right-click and choose to save it on your computer. The image quality is directly related to the current video quality you have selected, the higher the quality, the bigger the screenshot is. To close the image press the button located on the bottom right corner of the screenshot.  
+
+-
 
 ###<a name="adv_sidebar"/>Sidebar mode
 
-Allows you to open the current video or playlist in sidebar mode
+Allows you to open the current video or playlist in sidebar mode.  
+
+-
 
 ###<a name="adv_fullbrowser"/>Fullbrowser mode
 
-Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends or the user presses the Esc key the player will return to its normal size.
+Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends or the user presses the Esc key the player will return to its normal size.  
+
+-
