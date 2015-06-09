@@ -66,9 +66,7 @@
 ###<a name="outside_ads"/>Disable advertisements outside the video page
 
 Advertisements will no longer appear in the "What to watch", search results and channel pages.
-
 ![Watch page ads](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/watch%20page%20ads.png)
-
 ![Search page ads](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20page%20ads.png)  
 -
 
@@ -81,14 +79,12 @@ When you click on the YouTube logo (usually located on the top left corner of th
 ###<a name="sidebar_on"/>Enable sidebar mode
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in sidebar mode.
-
 ![Sidebar mode](https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20sidebar.png)  
 -
 
 ###<a name="remove_autoplay"/>Remove autoplay up next
 
 The autoplay up next suggested video feature will be removed. This feature shouldn't be confused with playlist autoplay.
-
 ![Remove autoplay up next](https://github.com/ParticleCore/Particle/raw/gh-pages/images/remove%20autoplay%20up%20next.png)  
 -
 
@@ -107,75 +103,67 @@ Depending on your choice, clicking on a channel or username link in YouTube will
 ###<a name="sub_grid"/>Grid layout in subscriptions
 
 Your subscription feed list will change into a grid layout which users might prefer due to being more compact and simple.
-
 ![Grid subscriptions](https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20grid.png)  
 -
 
 ###<a name="search_grid"/>Grid layout in search results
 
 Your search results list will change into a grid layout which users might prefer due to being more compact and simple.
-
 ![Grid search results](https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20results%20grid.png)  
 -
 
 ###<a name="blue_box"/>Improved blue notification box
 
 The blue notification box that usually appears on the top left area of YouTube whenever add or remove videos to a playlist will become flushed with the search field, resulting in a more pleasant experience.
-
 ![Notification box](https://github.com/ParticleCore/Particle/raw/gh-pages/images/notification%20box.png)  
 -
 
 ###<a name="hovercards_off"/>Disable hovercards
 
 Hovering channel or username links in YouTube will no longer display an hovercard which contains different information related to the respective channel.
-
 ![Hovercards](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hovercards.png)  
 -
 
 ###<a name="feed_titles"/>Compact titles in feeds
 
 Litles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
-
 ![Compact feed titles](https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20feed%20titles.png)  
 -
 
 ###<a name="blue_glow"/>Remove blue glow around clicked buttons
 
 The common blue glow around active elements (usually used by users that navigate in YouTube with a non-pointer device, such as a remote or keyboard) will no longer appear.
-
 ![Blue glow](https://github.com/ParticleCore/Particle/raw/gh-pages/images/blue%20glow.png)  
 -
 
 ###<a name="hide_footer"/>Hide footer
 
 The bottom section of YouTube will no longer be visible resulting in a less cluttered look.
-
 ![Hide footer](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20footer.png)  
 -
 
 ###<a name="hide_recom_sidebar"/>Hide recommended channels sidebar
 
 The sidebar in the subscriptions page will no longer appear.
-
 ![Hide recommended sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20recommended%20sidebar.png)  
 -
 
 ###<a name="hide_search_sidebar"/>Hide search results sidebar
 
 The sidebar in search results' pages will no longer appear.  
-
+![Hide search sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20search%20sidebar.png)
 -
 
 ###<a name="hide_channel_sidebar"/>Hide channel sidebar
 
 The sidebar in channels' pages will no longer appear.  
-
+![Hide channel sidebar](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20channel%20sidebar.png)
 -
 
 ###<a name="video_ads"/>Disable advertisements in the video page
 
 Advertisement will no longer appear in the video pages, including video ads.  
-
+![Video page ads](https://github.com/ParticleCore/Particle/raw/gh-pages/images/video%20page%20ads.png)
 -
 
 ###<a name="subs_ads_on"/>Enable advertisements only in videos from subscribed channels
@@ -187,13 +175,13 @@ Advertisement will be allowed only for videos belonging to channels that you are
 ###<a name="floating_player"/>Player always visible when reading comments
 
 Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.  
-
+![Floating player](https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player.png)
 -
 
 ###<a name="video_autoplay"/>Autoplay videos
 
 Videos will play automatically whenever you open a new video or visit channel pages that contain trailer videos.  
-
+![Video autoplay](https://github.com/ParticleCore/Particle/raw/gh-pages/images/player%20autoplay.png)
 -
 
 ###<a name="subtitles_off"/>Disable subtitles
@@ -270,13 +258,13 @@ When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this opt
 
 ###<a name="progress_color"/>Progress bar color
 
-The progress bar color will change colors according to the selected option.  
+The progress bar color in the default player will change colors according to the selected option.  
 
 -
 
 ###<a name="control_color"/>Control bar color
 
-The control bar color will change colors according to the selected option.  
+The control bar color in the default player will change colors according to the selected option.  
 
 -
 
