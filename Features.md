@@ -3,6 +3,7 @@
 **General**
 >[Disable advertisements outside the video page](#outside_ads)  
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
+>[Enable infinite scroll in feeds](#infinite_scroll)  
 >[Enable sidebar mode](#sidebar_on)  
 >[Remove autoplay up next](#remove_autoplay)  
 >[Disable SPF](#spf_off)  
@@ -73,6 +74,12 @@ Advertisements will no longer appear in the "What to watch", search results and 
 ###<a name="logo_redirect"/>YouTube logo redirects to subscriptions
 
 When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.  
+
+-
+
+###<a name="infinite_scroll"/>Enable infinite scroll in feeds
+
+This feature will allow you to scroll down your feeds non-stop (almost if your internet is not fast enough), no more need to click on the `Load more` button. Be aware that sometimes the button simply doesn't work and this is something I cannot change, just try refreshing the page or try again later.
 
 -
 
