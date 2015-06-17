@@ -61,6 +61,7 @@
 >[Take screenshot](#adv_screenshot)  
 >[Sidebar mode](#adv_sidebar)  
 >[Fullbrowser mode](#adv_fullbrowser)
+>[Cinema mode](#adv_cinema)
 
 -
 
@@ -386,5 +387,11 @@ Allows you to open the current video or playlist in sidebar mode.
 ###<a name="adv_fullbrowser"/>Fullbrowser mode
 
 Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends or the user presses the Esc key the player will return to its normal size.  
+
+-
+
+###<a name="adv_cinema"/>Cinema mode
+
+Whenever the video starts playing the entire page will turn dark around the player, it will keep that way even when the video is paused or buffering. Once it ends or if the user turns it off then the page will become light again.   
 
 -
