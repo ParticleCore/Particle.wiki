@@ -315,31 +315,32 @@ Extensive video titles will not break into new lines, instead the excess will be
 ###<a name="labelless_buttons"/>Short video description buttons
 
 The buttons present in the video header box (Add to, Share and More actions) will no longer show any labels.  
+![Labelless buttons](https://github.com/ParticleCore/Particle/raw/gh-pages/images/labelless%20buttons.png)
 
 -
 
 ###<a name="upload_counter"/>Show link with number of uploaded videos
 
 A return of an old YouTube feature; when enabled the number of uploaded videos of the current video author will display in front of his name as a link directed to the video page whenever possible.  
-
+![Upload count](https://github.com/ParticleCore/Particle/raw/gh-pages/images/upload%20count.png)
 -
 
 ###<a name="relative_upload_time"/>Show how long the video has been published
 
 A relative posting time will appear whenever possible in front of the published timestamp present in the video description box, making it more easier to know how long ago the video has been uploaded.  
-
+![Relative post time](https://github.com/ParticleCore/Particle/raw/gh-pages/images/relative%20post%20time.png)
 -
 
 ###<a name="hide_video_details"/>Hide video details
 
 The video description box will be hidden.  
-
+![Hide description](https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20description.png)
 -
 
 ###<a name="expand_description"/>Auto expand video description
 
 The video description box will automatically be expanded.  
-
+![Expand description](https://github.com/ParticleCore/Particle/raw/gh-pages/images/expand%20description.png)
 -
 
 ###<a name="blacklist_on"/>Enable blacklist
