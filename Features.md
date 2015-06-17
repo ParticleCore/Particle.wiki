@@ -60,7 +60,7 @@
 >[Open thumbnail](#adv_thumbnail)  
 >[Take screenshot](#adv_screenshot)  
 >[Sidebar mode](#adv_sidebar)  
->[Fullbrowser mode](#adv_fullbrowser)
+>[Fullbrowser mode](#adv_fullbrowser)  
 >[Cinema mode](#adv_cinema)
 
 -
