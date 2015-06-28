@@ -68,7 +68,7 @@
 ###<a name="outside_ads"/>Disable advertisements outside the video page
 
 Advertisements will no longer appear in the "What to watch", search results and channel pages.
-<img title="Watch page ads" src="https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/watch%20page%20ads.png" width="700" height="260">
+<img title="Watch page ads" src="https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/watch%20page%20ads.png" width="700" height="260">  
 <img title="Search page ads" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/search%20page%20ads.png" width="700" height="260">
 -
 
@@ -273,7 +273,7 @@ The progress bar color in the default player will change colors according to the
 ###<a name="control_color"/>Control bar color
 
 The control bar color in the default player will change colors according to the selected option.  
-![Controls color](https://github.com/ParticleCore/Particle/blob/gh-pages/images/controls%20color.png)
+<img title="Controls color" src="https://github.com/ParticleCore/Particle/blob/gh-pages/images/controls%20color.png" width="700" height="260">
 -
 
 ###<a name="separate_playlist"/>Separate playlist from player
