@@ -345,7 +345,7 @@ The video description box will automatically be expanded.
 
 ###<a name="blacklist_on"/>Enable blacklist
 
-A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit the your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist.  
+A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist. You can also click on the usernames and it will lead you to the specific channel.  
 
 -
 
