@@ -278,7 +278,7 @@ The control bar color in the default player will change colors according to the 
 
 ###<a name="separate_playlist"/>Separate playlist from player
 
-While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead with will be more inline with the recommended videos sidebar.  
+While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead it will be more inline with the recommended videos sidebar.  
 <img title="Separate playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/separate%20playlist.png" width="640" height="238">
 -
 
