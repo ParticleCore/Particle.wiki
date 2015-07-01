@@ -387,7 +387,7 @@ Allows you to open the current video or playlist in sidebar mode.
 
 ###<a name="adv_fullbrowser"/>Fullbrowser mode
 
-Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends or the user presses the Esc key the player will return to its normal size.  
+Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends the player will return to its normal size. To return to the normal mode before the video ends simply press the Esc key or click the resize button present in the player, next to the Fullscreen button.  
 
 -
 
