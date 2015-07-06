@@ -134,7 +134,7 @@ Hovering channel or username links in YouTube will no longer display an hovercar
 
 ###<a name="feed_titles"/>Compact titles in feeds
 
-Litles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
+Titles in video thumbnails will no longer display in full, instead the excess text will be hidden and the common three dots (...) will indicate when a title is longer than the visible text.
 <img title="Compact feed titles" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/compact%20feed%20titles.png" width="640" height="238">
 -
 
