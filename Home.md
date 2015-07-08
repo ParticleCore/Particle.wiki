@@ -1,14 +1,15 @@
 #Welcome to the YouTube Plus wiki
 
 
-YouTube Plus (codename Particle) is focused on providing an extended YouTube experience for the user.
 
-This software is currently being published as an add-on for Firefox, extension for Chrome and userscript for Greasemonkey, and Tampermonkey. At the moment no support will be provided outside these platforms.
+YouTube + (codename Particle) is focused on providing an extended YouTube experience for the user.
 
-This software supports only YouTube's HTML5 player. Some features will not work when using YouTube's flash player.
+Current support is being provided for:  
+![Firefox 38+](https://img.shields.io/badge/Firefox-38%2B-orange.svg)  ![Greasemonkey 3.2+](https://img.shields.io/badge/Greasemonkey-3.2%2B-yellow.svg)  
+![Chrome  42+](https://img.shields.io/badge/Chrome-42%2B-blue.svg)  ![Tampermonkey 3.10+](https://img.shields.io/badge/Tampermonkey-3.10%2B-green.svg)  
 
-###[Download](./Download)
+At the moment no support will be provided outside these platforms. YT+ supports only YouTube's HTML5 player, some features will not work when using YouTube's flash player.
 
-###[Features](./Features)
 
-###[Report a problem](./Report-a-problem)
+
+**[Download](https://github.com/ParticleCore/Particle/wiki/Download) | [Features](https://github.com/ParticleCore/Particle/wiki/Features) | [Report a problem](https://github.com/ParticleCore/Particle/wiki/Report-a-problem)**
