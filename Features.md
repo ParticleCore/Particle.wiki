@@ -240,7 +240,7 @@ DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynami
 
 ###<a name="default_quality"/>Default video quality
 
-Set your preferred video quality and the player will load by default the selected quality or closest to it if not available, except in the new transparent player which doesn't appear to behave the same way when the chosen quality does not exist.  
+Set your preferred video quality and the player will load by default the selected quality or closest to it if the chosen quality not available.
 
 -
 
