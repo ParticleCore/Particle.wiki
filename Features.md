@@ -400,7 +400,7 @@ Whenever the video starts playing the entire page will turn dark around the play
 
 ###<a name="adv_frame"/>Frame by frame
 
-While active, this option will allow you to accurately skip single frames ahead or behind. While holding the Shift key, use the keyboard right and left arrows to navigate to the next or previous frames.  
+While active, this option will allow you to accurately skip single frames ahead or behind. While pressing the Shift key, use the keyboard right and left arrows to navigate to the next or previous frames.  
 If during 60fps videos it looks like you are only changing frames after you press the arrow key twice then this is because the video was recorded at 60fps, but the original video source (mostly games) was not running at 60fps.   
 
 -
