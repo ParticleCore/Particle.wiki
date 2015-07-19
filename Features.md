@@ -184,7 +184,10 @@ Advertisement will be allowed only for videos belonging to channels that you are
 ###<a name="floating_player"/>Player always visible when reading comments
 
 Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.  
-<img title="Floating player" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player.png" width="640" height="238">
+<img title="Floating player" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player.png" width="640" height="238">  
+
+You can also move the player to any position you desire or set it to the default sidebar aligned behavior.  
+<img title="Floating player move" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player%20move.png" width="640" height="238">  
 -
 
 ###<a name="video_autoplay"/>Autoplay videos
