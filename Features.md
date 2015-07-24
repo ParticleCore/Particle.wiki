@@ -24,7 +24,7 @@
 >[Enable advertisements only in videos from subscribed channels](#subs_ads_on)  
 >[Player always visible when reading comments](#floating_player)  
 >[Autoplay videos](#video_autoplay)  
->[Disable subtitles](#subtitles_off)  
+>[Disable subtitles and CC](#subtitles_off)  
 >[Disable annotations](#annotations_off)  
 >[Disable share panel when video ends](#share_panel_off)  
 >[Memorize audio volume](#remember_volume)  
@@ -196,9 +196,9 @@ Videos will play automatically whenever you open a new video or visit channel pa
 <img title="Video autoplay" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/player%20autoplay.png" width="640" height="238">
 -
 
-###<a name="subtitles_off"/>Disable subtitles
+###<a name="subtitles_off"/>Disable subtitles and CC
 
-Subtitles will no longer be displayed automatically or (in some cases) not at all.  
+Subtitles and Closed Captions will no longer be displayed automatically or not at all.  
 
 -
 
