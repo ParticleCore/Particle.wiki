@@ -288,7 +288,7 @@ While watching playlists with the player in normal mode the playlist will no lon
 
 ###<a name="playlist_autoplay"/>Enable playlist autoplay control
 
-A button will appear in playlists wich will allow you to control wether or not the playlist should play the next video when the current one ends.  
+A button will appear in playlists wich will allow you to control wether or not the playlist should go to the next video when the current one ends.  
 <img title="Playlist autoplay" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/playlist%20autoplay.png" width="640" height="238">
 -
 
