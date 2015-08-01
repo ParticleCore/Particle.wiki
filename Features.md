@@ -106,6 +106,7 @@ SPF ([Structured Page Fragments](https://github.com/youtube/spfjs)) will be disa
 ###<a name="channel_page"/>Default channel page
 
 Depending on your choice, clicking on a channel or username link in YouTube will allow you to go directly to a specific section of their channel instead of the main Home channel page.  
+This feature only works outside the channel page.
 
 -
 
