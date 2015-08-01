@@ -82,7 +82,7 @@ When you click on the YouTube logo (usually located on the top left corner of th
 
 ###<a name="sub_playlist"/>Enable subscription playlist
 
-This feature will place a new button in your subscription feed, clicking on it will load the most recent videos in your subscription feed into a playlist up to a maximum of 20 videos.
+This feature will place a new button in your subscription feed, clicking on it will load the most recent videos in your subscription feed into a playlist with up to a maximum of 20 videos.
 <img title="Subscription playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20playlist.png" width="640" height="238">
 
 
