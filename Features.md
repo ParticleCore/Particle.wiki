@@ -3,6 +3,7 @@
 **General**
 >[Disable advertisements outside the video page](#outside_ads)  
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
+>[Enable subscription playlist](#sub_playlist)  
 >[Enable infinite scroll in feeds](#infinite_scroll)  
 >[Enable sidebar mode](#sidebar_on)  
 >[Remove autoplay up next](#remove_autoplay)  
@@ -76,6 +77,14 @@ Advertisements will no longer appear in the "What to watch", search results and 
 ###<a name="logo_redirect"/>YouTube logo redirects to subscriptions
 
 When you click on the YouTube logo (usually located on the top left corner of the website) you will be redirected to your subscriptions page instead of the What to watch page.  
+
+-
+
+###<a name="sub_playlist"/>Enable subscription playlist
+
+This feature will place a new button in your subscription feed, clicking on it will load the most recent videos in your subscription feed into a playlist up to a maximum of 20 videos.
+<img title="Subscription playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20playlist.png" width="640" height="238">
+
 
 -
 
