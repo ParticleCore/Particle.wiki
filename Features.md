@@ -33,12 +33,9 @@
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
 >[Default video quality](#default_quality)  
->[Hide player controls](#hide_controls)  
 >[Disable dynamic player size in default view](#dynamic_size_off)  
 >[Fit to page in theater mode](#fit_to_page)  
 >[Fit to page max width](#fit_max_width)  
->[Progress bar color](#progress_color)  
->[Control bar color](#control_color)  
 >[Separate playlist from player](#separate_playlist)  
 >[Enable playlist autoplay control](#playlist_autoplay)  
 >[Enable reverse playlist control](#playlist_reverse)  
@@ -254,12 +251,6 @@ Set your preferred video quality and the player will load by default the selecte
 
 -
 
-###<a name="hide_controls"/>Hide player controls
-
-Controls will automatically hide in the default YouTube player.  
-<img title="Hide controls" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/hide%20controls.png" width="640" height="238">
--
-
 ###<a name="dynamic_size_off"/>Disable dynamic player size in default view
 
 When watching videos in normal mode, the player and page will no longer increase according to the size of the browser, instead they will stay at the smallest size as per the old behavior.  
@@ -276,18 +267,6 @@ When watching videos in theater mode the player will adjust itself to the max av
 
 When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach (default 1280px).  
 
--
-
-###<a name="progress_color"/>Progress bar color
-
-The progress bar color in the default player will change colors according to the selected option.  
-<img title="Progress color" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/progress%20color.png" width="640" height="238">
--
-
-###<a name="control_color"/>Control bar color
-
-The control bar color in the default player will change colors according to the selected option.  
-<img title="Controls color" src="https://github.com/ParticleCore/Particle/blob/gh-pages/images/controls%20color.png" width="640" height="238">
 -
 
 ###<a name="separate_playlist"/>Separate playlist from player
