@@ -254,7 +254,7 @@ Set your preferred video quality and the player will load by default the selecte
 
 ###<a name="info_bar"/>Enable info bar with watch later button
 
-This feature will enable the top bar of the player to be visible while not in fullscreen, restoring easy access to the watch later button in the new transparent player layout.  
+This feature will enable the top bar of the player to become visible while not in fullscreen, restoring easy access to the watch later button in the new transparent player layout.  
 <img title="Info bar" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/info%20bar.png" width="640" height="238">
 -
 
