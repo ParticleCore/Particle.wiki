@@ -6,6 +6,9 @@ The word "software" includes the add-on, extension and userscript versions.
 
 ## Troubleshooting
 
+- Make sure you are not using the Flash player. Right click your player and see if it lists "About Adobe Flash Player <Number>..."
+ - The software works with the Flash player, but many features do not simply because they are not compatible or possible to work with the limitations imposed by this player type. The only solutions are to use the HTML5 player by visiting this link and activating it: https://www.youtube.com/html5 or to use the Flash player without using the incompatible features
+
 - Disable the software and restart the browser.
  - If the problem still persists then it is not related to the software. It might be caused by another software, browser setting or by the website itself
  - If the problem doesn't persist move to the next step
