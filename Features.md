@@ -1,6 +1,7 @@
 #Features
 
 **General**
+> **General**  
 >[Disable advertisements outside the video page](#outside_ads)  
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
 >[Enable subscription playlist](#sub_playlist)  
@@ -9,6 +10,7 @@
 >[Remove autoplay up next](#remove_autoplay)  
 >[Disable SPF](#spf_off)  
 >[Default channel page](#channel_page)  
+> **Layout**  
 >[Grid layout in subscriptions](#sub_grid)  
 >[Grid layout in search results](#search_grid)  
 >[Improved blue notification box](#blue_box)  
@@ -21,6 +23,7 @@
 >[Hide channel sidebar](#hide_channel_sidebar)  
 
 **Video**
+> **Player settings**  
 >[Disable advertisements in the video page](#video_ads)  
 >[Enable advertisements only in videos from subscribed channels](#subs_ads_on)  
 >[Player always visible when reading comments](#floating_player)  
@@ -33,13 +36,16 @@
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
 >[Default video quality](#default_quality)  
+> **Player layout**  
 >[Enable info bar with watch later button](#info_bar)  
 >[Disable dynamic player size in default view](#dynamic_size_off)  
 >[Fit to page in theater mode](#fit_to_page)  
 >[Fit to page max width](#fit_max_width)  
+> **Playlists**  
 >[Separate playlist from player](#separate_playlist)  
 >[Enable playlist autoplay control](#playlist_autoplay)  
 >[Enable reverse playlist control](#playlist_reverse)  
+> **Layout**  
 >[Comment section](#comments)  
 >[Sidebar mode alignment](#sidebar_align)  
 >[Compact title in video description](#video_title)  
