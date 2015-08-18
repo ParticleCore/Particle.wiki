@@ -32,6 +32,7 @@
 >[Disable annotations](#annotations_off)  
 >[Disable share panel when video ends](#share_panel_off)  
 >[Memorize audio volume](#remember_volume)  
+>[Player shortcuts always active](#shortcuts_on)  
 >[Memorize player mode](#remember_mode)  
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
@@ -231,6 +232,12 @@ The share panel will no longer open automatically whenever the video stops playi
 ###<a name="remember_volume"/>Memorize audio volume
 
 Videos will remember the volume setting you last changed to.  
+
+-
+
+###<a name="shortcuts_on"/>Player shortcuts always active
+
+When this feature is active all player shortcuts will be functional automatically without having to click on the player. They should not interfere with typing functionalities so that the user can post/reply comments or use the search bar.  
 
 -
 
