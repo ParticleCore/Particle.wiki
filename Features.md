@@ -2,6 +2,7 @@
 
 **General**
 > **General**  
+>[Use modified YT+ language](#custom_lang)  
 >[Disable advertisements outside the video page](#outside_ads)  
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
 >[Enable subscription playlist](#sub_playlist)  
@@ -70,6 +71,12 @@
 >[Cinema mode](#adv_cinema)  
 >[Frame by frame](#adv_frame)
 
+-
+
+###<a name="custom_lang"/>Use modified YT+ language
+
+When enabled YT+ will use the custom language added by the user or fall back to the default language if there is none. To add a custom language simply click on the language button located on the top right and modify the labels as you want. Do not modify any of the label names (left side), only modify their translations (right side).  
+<img title="Watch page ads" src="https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/custom%20language.png" width="640" height="238">
 -
 
 ###<a name="outside_ads"/>Disable advertisements outside the video page
