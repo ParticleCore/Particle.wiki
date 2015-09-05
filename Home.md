@@ -13,3 +13,11 @@ At the moment no support will be provided outside these platforms. YT+ supports 
 
 
 **[Download](https://github.com/ParticleCore/Particle/wiki/Download) | [Features](https://github.com/ParticleCore/Particle/wiki/Features) | [Report a problem](https://github.com/ParticleCore/Particle/wiki/Report-a-problem)**
+  
+
+***  
+Thank you to the people that have contributed to the translations:  
+
+Language|Translators
+:--------|:-----------
+Polish | [Piotr Żółtowski](https://github.com/Piter432)
