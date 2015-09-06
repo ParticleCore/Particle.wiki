@@ -20,4 +20,5 @@ Thank you to the people that have contributed to the translations:
 
 Language|Translators
 :--------|:-----------
+Chinese | [Chi Lei](Chi Lei)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
