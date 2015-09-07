@@ -20,5 +20,5 @@ Thank you to the people that have contributed to the translations:
 
 Language|Translators
 :--------|:-----------
-Chinese | [Chi Lei](Chi Lei) , [Laincat](https://greasyfork.org/en/forum/discussion/5890/x) , [Shevchenko](http://bbs.kafan.cn/thread-1849865-1-1.html)
+Chinese | [Chi Lei](Chi Lei) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
