@@ -200,7 +200,7 @@ Advertisement will no longer appear in the video pages, including video ads.
 ###<a name="subs_ads_on"/>Enable advertisements only in videos from subscribed channels
 
 Advertisement will be allowed only for videos belonging to channels that you are subscribed to.  
-
+<img title="Video page ads" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscribed%20ads.png" width="640" height="238">
 -
 
 ###<a name="floating_player"/>Player always visible when reading comments
