@@ -200,7 +200,7 @@ Advertisement will no longer appear in the video pages, including video ads.
 ###<a name="subs_ads_on"/>Enable advertisements only in videos from subscribed channels
 
 Advertisement will be allowed only for videos belonging to channels that you are subscribed to.  
-<img title="Video page ads" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscribed%20ads.png" width="640" height="238">
+<img title="Subscribed ads" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscribed%20ads.png" width="640" height="238">
 -
 
 ###<a name="floating_player"/>Player always visible when reading comments
@@ -408,7 +408,7 @@ Allows you to open the current video or playlist in sidebar mode.
 ###<a name="adv_fullbrowser"/>Fullbrowser mode
 
 Whenever the video starts playing the player will fill the entire space available in the browser. Once the video ends the player will return to its normal size. To return to the normal mode before the video ends simply press the Esc key or click the resize button present in the player, next to the Fullscreen button.  
-
+<img title="Fullbrowser mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/fullbrowser%20mode.png" width="640" height="238">
 -
 
 ###<a name="adv_cinema"/>Cinema mode
