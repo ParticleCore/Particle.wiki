@@ -396,7 +396,7 @@ Opens the video thumbnail image in a new window.
 ###<a name="adv_screenshot"/>Take screenshot
 
 While the video is playing, an image taken from the video at the moment the button was pressed will appear on the bottom right corner which you can right-click and choose to save it on your computer. The image quality is directly related to the current video quality you have selected, the higher the quality, the bigger the screenshot is. To close the image press the button located on the bottom right corner of the screenshot.  
-
+<img title="Take screenshot" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/take%20screenshot.png" width="640" height="238">
 -
 
 ###<a name="adv_sidebar"/>Sidebar mode
