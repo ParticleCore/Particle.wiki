@@ -414,7 +414,7 @@ Whenever the video starts playing the player will fill the entire space availabl
 ###<a name="adv_cinema"/>Cinema mode
 
 Whenever the video starts playing the entire page will turn dark around the player, it will keep that way even when the video is paused or buffering. Once it ends or if the user turns it off then the page will become light again.   
-
+<img title="Cinema mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/cinema%20mode.png" width="640" height="238">
 -
 
 ###<a name="adv_frame"/>Frame by frame
