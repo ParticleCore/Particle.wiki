@@ -385,7 +385,7 @@ Make videos play again when they reach the end.
 
 ###<a name="adv_seek"/>Seek map 
 
->_Deprecated_
+>_Deprecated feature as of 0.6.5_
 
 Whenever available, a map containing images of the video at certain times will appear in the video allowing you to jump to a specific moment by clicking on the respective image at that time.  
 
