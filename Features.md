@@ -63,7 +63,7 @@
 **Advanced options** (only located below the video player)
 >[Autoplay](#adv_autoplay)  
 >[Repeat video](#adv_repeat)  
->[Seek map](#adv_seek)  
+>[Seek map](#adv_seek) _Deprecated_  
 >[Open thumbnail](#adv_thumbnail)  
 >[Take screenshot](#adv_screenshot)  
 >[Sidebar mode](#adv_sidebar)  
@@ -383,7 +383,9 @@ Make videos play again when they reach the end.
 
 -
 
-###<a name="adv_seek"/>Seek map
+###<a name="adv_seek"/>Seek map 
+
+>_Deprecated_
 
 Whenever available, a map containing images of the video at certain times will appear in the video allowing you to jump to a specific moment by clicking on the respective image at that time.  
 
