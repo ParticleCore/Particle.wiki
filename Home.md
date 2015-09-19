@@ -20,6 +20,7 @@ Thank you to the people that have contributed to the translations:
 
 Language|Translators
 :--------|:-----------
-Chinese | [Chi Lei](Chi Lei) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html)
+Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html)
+Italian | [gzz93](https://github.com/gzz93)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
 Spanish (Latin America) | [Freddy Morán Jr.](https://github.com/Freddynic159)
