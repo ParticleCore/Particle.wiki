@@ -1,8 +1,11 @@
 ##Firefox
 
-#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) | v0.6.7 and above only for Firefox versions capable of [disabling signature requirement](http://www.ghacks.net/2015/06/19/how-to-disable-the-firefox-40-add-on-signing-requirement/).
+#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi)  
+Only for Firefox versions capable of [disabling signature requirement](http://www.ghacks.net/2015/06/19/how-to-disable-the-firefox-40-add-on-signing-requirement/)
 
-#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/) | Will no longer be updated
+-
+#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)  
+AMO version will no longer be updated
 
 ##Chrome
 
