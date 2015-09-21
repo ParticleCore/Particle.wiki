@@ -1,6 +1,7 @@
 ##Firefox
 
-#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)
+#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi)  
+>_YT+ 0.6.7 and above only for Firefox versions capable of [disabling signature requirement](http://www.ghacks.net/2015/06/19/how-to-disable-the-firefox-40-add-on-signing-requirement/)._
 
 ##Chrome
 
