@@ -23,7 +23,7 @@ The word "software" includes the add-on, extension and userscript versions.
 - Reset the software settings to their default.
  - If the problem still persists move to the next step
 
-- Create a new browser profile and install only YT+, see if the problem still persists. New profile instructions: [Chrome](https://support.google.com/chrome/answer/142059) | [Firefox](https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles#w_starting-the-profile-manager)
+- Create a new browser profile and install only YouTube+, see if the problem still persists. New profile instructions: [Chrome](https://support.google.com/chrome/answer/142059) | [Firefox](https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles#w_starting-the-profile-manager)
  - If the problem doesn't persist then it was a browser setting that was causing the issue
  - If the problem still persists move to the posting section
 
