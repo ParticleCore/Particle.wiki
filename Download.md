@@ -1,7 +1,7 @@
 ##Firefox
 
 #####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi)  
-#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/) (test version available in the [archive section](https://addons.mozilla.org/firefox/addon/youtube-plus/versions/) waiting review)
+#####[Mozila Add-ons](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/) (recent version available in the [archive section](https://addons.mozilla.org/firefox/addon/youtube-plus/versions/) waiting review)
 
 ##Chrome
 
