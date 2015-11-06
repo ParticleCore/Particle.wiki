@@ -10,7 +10,7 @@ Current support is being provided for:
 
 At the moment no support will be provided outside these platforms. YT+ supports only YouTube's HTML5 player, some features will not work when using YouTube's flash player.
 
-
+Due to time and framework limitations I am unable to accept any more feature requests.
 
 **[Download](https://github.com/ParticleCore/Particle/wiki/Download) | [Features](https://github.com/ParticleCore/Particle/wiki/Features) | [Report a problem](https://github.com/ParticleCore/Particle/wiki/Report-a-problem) | [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UMVQJJFG4BFHW)**
   
@@ -24,4 +24,5 @@ Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan
 Chinese (Taiwan) | [aee1027](https://github.com/aee1027)
 Italian | [Patrick Gazzola](https://github.com/gzz93)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
+Russian | [Habetdin](https://github.com/Habetdin)
 Spanish (Latin America) | [Freddy Morán Jr.](https://github.com/Freddynic159)
