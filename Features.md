@@ -270,7 +270,7 @@ _Constant buffering no longer works in Chrome._
 
 ###<a name="hfr_off"/>Disable HFR (60fps)
 
-HFR (High Frame Rate) streams will be disabled. Videos that offer quality options with more than 30fps will no longer list them, instead the regular options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
+HFR (High Frame Rate) streams will be disabled. Videos that offer quality options with more than 30fps will no longer list them, instead the same quality options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
 
 -
 
