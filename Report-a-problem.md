@@ -34,7 +34,7 @@ The word "software" includes the add-on, extension and userscript versions.
 
 - Issues must be in English only, no other language will be accepted.
 
-- To post your issue you must use the following template, filled in accordingly following the instructions mentioned on the next step:
+- To post your issue the following template will be of extreme help. Fill it accordingly following the instructions mentioned on the next step:
 
         Browser Name: 
 
