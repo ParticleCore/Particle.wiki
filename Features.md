@@ -37,6 +37,7 @@
 >[Memorize player mode](#remember_mode)  
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
+>[Disable HFR (60fps)](#hfr_off)  
 >[Default video quality](#default_quality)  
 > **Player layout**  
 >[Enable info bar with watch later button](#info_bar)  
@@ -264,6 +265,12 @@ Use your mouse wheel to increase or decrease the video volume in steps of 5 up t
 
 DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allowing YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below with no 60fps.  
 _Constant buffering no longer works in Chrome._  
+
+-
+
+###<a name="hfr_off"/>Disable HFR (60fps)
+
+HFR (High Frame Rate) streams will be disabled. Videos that offer quality options with more than 30fps will no longer list them, instead the regular options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
 
 -
 
