@@ -275,7 +275,7 @@ HFR (High Frame Rate) streams will be disabled. Videos that offer quality option
 
 -
 
-###<a name="force_html"/>Use the HTML5 player when possible
+###<a name="force_html5"/>Use the HTML5 player when possible
 
 The HTML5 player will be used by default whenever it is possible. Disabling this will cause some features to not work whenever the Flash player is being used simply because they are not possible with the Flash version.
 
