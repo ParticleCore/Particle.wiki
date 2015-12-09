@@ -38,7 +38,7 @@
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
 >[Disable HFR (60fps)](#hfr_off)  
->[Use the HTML5 player when possible](#force_html5)
+>[Use the HTML5 player when possible](#force_html5)  
 >[Default video quality](#default_quality)  
 > **Player layout**  
 >[Enable info bar with watch later button](#info_bar)  
