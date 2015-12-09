@@ -38,6 +38,7 @@
 >[Change volume with mouse wheel](#wheel_volume)  
 >[Disable DASH playback](#dash_off)  
 >[Disable HFR (60fps)](#hfr_off)  
+>[Use the HTML5 player when possible](#force_html5)
 >[Default video quality](#default_quality)  
 > **Player layout**  
 >[Enable info bar with watch later button](#info_bar)  
@@ -271,6 +272,12 @@ _Constant buffering no longer works in Chrome._
 ###<a name="hfr_off"/>Disable HFR (60fps)
 
 HFR (High Frame Rate) streams will be disabled. Videos that offer quality options with more than 30fps will no longer list them, instead the same quality options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
+
+-
+
+###<a name="force_html"/>Use the HTML5 player when possible
+
+The HTML5 player will be used by default whenever it is possible. Disabling this will cause some features to not work whenever the Flash player is being used simply because they are not possible with the Flash version.
 
 -
 
