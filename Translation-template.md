@@ -1,6 +1,6 @@
 #Translation template
 
-If you are interested in contributing to the translations (locales) and prefer to collaborate through pull/merge requests please try to follow these points as they will make the process easier.
+If you are interested in contributing to the translations (locales) please try to follow these points as they will make the process easier.
 
 ##Creating a new locale from scratch  
 When creating a new locale please keep in mind these details:
