@@ -14,6 +14,7 @@ For example, if you have selected the `English (US)` language then the console w
  - Keep the current spacing format. The extra spaces are present to make maintenance and readability easier.  
 
 ##Merge request   
+ - Once the locale has been properly translated or updated, the commit title (usually where it reads `Create new file` or `Update xx_XX.json`) must include just the language name in its native form. Using the previous example for a Russian locale, the commit title must have only the original name `Русский` and nothing else.
  - If you wish to include extended descriptions feel free to do as you wish. Usually I simply mention which label(s) have been [added/removed/updated](https://github.com/ParticleCore/Particle/commit/9aae690cb999edc8f502a9d94a362d229275180b) or [file creation](https://github.com/ParticleCore/Particle/commit/56130d80ab981efacd4c22cf7ce294841e9468a2). This is not required, but could be helpful down the road.  
 
 If everything is done correctly, YT+ should be able to automatically verify for new locales or updates to existing ones depending just on the current language the user has selected on YouTube. Having the locales organized with the original names also makes it easier to find the ideal language for others that want to contribute.
