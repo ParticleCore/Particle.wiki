@@ -16,7 +16,7 @@ Due to time and framework limitations I am unable to accept any more feature req
   
 
 ***  
-[](#thanks_translators)Thank you to the people that have contributed to the translations:  
+####Thank you to the people that have contributed to the translations:  
 
 Language|Translators
 :--------|:-----------
