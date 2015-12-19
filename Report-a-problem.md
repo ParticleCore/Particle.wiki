@@ -1,6 +1,6 @@
 # Instructions for reporting a problem
 
-Before reporting please follow the troubleshooting guide first, it contains steps that will help you solving most of the problems that might not be related or directly related to the extension.
+Before reporting please follow the troubleshooting guide first, it contains steps that will help you solve most of the problems that might not be related or directly related to the extension.
 
 ## Troubleshooting
 
