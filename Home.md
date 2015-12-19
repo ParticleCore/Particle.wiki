@@ -23,6 +23,7 @@ Language|Translators
 Bulgarian | [AdmiralAnimE](https://github.com/AdmiralAnimE)
 Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html)
 Chinese (Taiwan) | [aee1027](https://github.com/aee1027)
+Dutch | [Nhoise](https://github.com/Nhoise)
 Italian | [Patrick Gazzola](https://github.com/gzz93)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
 Portuguese (Brazil) | [mauriciocolli](https://github.com/mauriciocolli)
