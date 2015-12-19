@@ -4,6 +4,10 @@ Before reporting please follow the troubleshooting guide first, it contains step
 
 ## Troubleshooting
 
+- This extension is only being supported for Firefox 38+ and Chrome 42+, there are no plans to support any other browser in the future. If you are using a different browser then try running the extension in one of the two supported versions.
+
+ - If the problem still persists move to the next step.
+
 - Make sure you are not using the Flash player. Right click on your player and see if it lists "About Adobe Flash Player <Number>..."
  - The extension works with the Flash player, but many features do not simply because they are not compatible or possible to work with the limitations imposed by this player type. The only solutions are to use the HTML5 player by visiting this link and activating it: https://www.youtube.com/html5 or to use the Flash player without using the incompatible features
 
