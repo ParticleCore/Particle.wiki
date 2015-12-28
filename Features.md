@@ -319,7 +319,6 @@ When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this opt
 >_Deprecated feature as of 0.9.8_
 
 While watching playlists with the player in normal mode the playlist will no longer be connected to the player, instead it will be more inline with the recommended videos sidebar.  
-<img title="Separate playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/separate%20playlist.png" width="640" height="238">
 -
 
 ###<a name="playlist_autoplay"/>Enable playlist autoplay control
