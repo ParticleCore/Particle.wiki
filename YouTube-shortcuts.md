@@ -18,8 +18,8 @@ Keys|Function
 `Shift + k` | Play / pause video
 `Shift + p` | Load previous video
 `Shift + n` | Load next video
-`Alt + Left arrow` | Load previous video
-`Alt + Right arrow` | Load next video
+`Alt + Left arrow` | Load previously played video
+`Alt + Right arrow` | Load next played video (if existent)
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
