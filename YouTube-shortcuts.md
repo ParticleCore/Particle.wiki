@@ -29,7 +29,6 @@ Keys|Function
 `w` | Change subtitles/CC window opacity
 `=` | Increase subtitles/CC text size (English keyboard)
 `-` | Decrease subtitles/CC text size (English keyboard)
-`Enter` | Play / pause video
 `Spacebar` | Play / pause video
 `Home` | Skip to start of video
 `End` | Skip to end of video
