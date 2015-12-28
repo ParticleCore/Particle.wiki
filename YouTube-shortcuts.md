@@ -21,7 +21,6 @@ Keys|Function
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
-`Shift + c` | Toggle subtitles/CC
 `Enter` | Play / pause video
 `Spacebar` | Play / pause video
 `Home` | Skip to start of video
@@ -30,6 +29,12 @@ Keys|Function
 `Right arrow` | Skip ahead 5s
 `Up arrow` | Increase volume by 5%
 `Down arrow` | Decrease volume by 5%
+`c` | Toggle subtitles/CC
+`b` | Change subtitles/CC background
+`o` | Change subtitles/CC text opacity
+`w` | Change subtitles/CC window opacity
+`=` | Increase subtitles/CC text size (English keyboard)
+`-` | Decrease subtitles/CC text size (English keyboard)
 
 
  With time some of these shortcuts might become deprecated and others added, if such is the case with any you might find (missing or non functioning) please let me know so that I can update the lists accordingly.
