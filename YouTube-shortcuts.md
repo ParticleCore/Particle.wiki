@@ -12,7 +12,6 @@ Keys|Function
 `k` | Play / pause video
 `m` | Mute / unmute video
 `Esc` | Exit fullscreen
-`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25
 `Shift + p` | Load previous video
@@ -28,6 +27,7 @@ Keys|Function
 `w` | Change subtitles/CC window opacity
 `=` | Increase subtitles/CC text size (English keyboard)
 `-` | Decrease subtitles/CC text size (English keyboard)
+`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
 `Spacebar` | Play / pause video
 `Home` | Skip to start of video
 `End` | Skip to end of video
