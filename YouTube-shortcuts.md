@@ -7,6 +7,8 @@ The following lists represent the currently supported shortcuts for the YouTube 
 Keys|Function
 :--------|:-----------
 `f` | Enter/exit fullscreen
+`j` | Skip behind 10s
+`l` | Skip ahead 10s
 `k` | Play / pause video
 `Esc` | Exit fullscreen
 `0 to 9` | Skip to X0% of the video (1 = 10%, 9 = 90%)
