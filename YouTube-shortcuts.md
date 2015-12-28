@@ -8,6 +8,8 @@ Keys|Function
 :--------|:-----------
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25
+`Shift + p` | Load previous video
+`Shift + n` | Load next video
 `Shift + m` | Mute/unmute video
 `Shift + k` | Play/pause video
 `f` | Enter/exit fullscreen
@@ -15,9 +17,12 @@ Keys|Function
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
+`Shift + c` | Toggle subtitles/CC
 `Spacebar` | Play/pause video
 `Left arrow` | Skip behind 5s
 `Right arrow` | Skip ahead 5s
 `Up arrow` | Increase volume by 5%
 `Down arrow` | Decrease volume by 5%
+
+
  With time some of these shortcuts might become deprecated and others added, if such is the case with any you might find (missing or non functioning) please let me know so that I can update the lists accordingly.
