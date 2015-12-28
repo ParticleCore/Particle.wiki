@@ -210,7 +210,7 @@ Advertisement will be allowed only for videos belonging to channels that you are
 Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.  
 <img title="Floating player" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player.png" width="640" height="238">  
 
-You can also move the player to any position you desire or set it to the default sidebar aligned behavior. To move the player, press and hold the mouse button on the move button/icon, drag to the position you like and then release the mouse button.  
+You can also move the player to any position you desire or set it to the default sidebar aligned behavior. To move the player press and hold the mouse button on the move button/icon, drag to the position you like and then release the mouse button.  
 <img title="Floating player move" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player%20move.png" width="640" height="238">  
 -
 
