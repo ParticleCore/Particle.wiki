@@ -10,12 +10,11 @@ Keys|Function
 `j` | Skip behind 10s
 `l` | Skip ahead 10s
 `k` | Play / pause video
+`m` | Mute / unmute video
 `Esc` | Exit fullscreen
 `0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25
-`Shift + m` | Mute / unmute video
-`Shift + k` | Play / pause video
 `Shift + p` | Load previous video
 `Shift + n` | Load next video
 `Alt + Left arrow` | Load previously played video
