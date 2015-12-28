@@ -248,6 +248,8 @@ Videos will remember the volume setting you last changed to.
 
 When this feature is active all player shortcuts will be functional automatically without having to click on the player. They should not interfere with typing functionalities so that the user can post/reply comments or use the search bar.  
 
+To see which shortcuts the YouTube player supports please see the following table: [YouTube shortcuts](https://github.com/ParticleCore/Particle/wiki/YouTube-shortcuts)
+
 -
 
 ###<a name="remember_mode"/>Memorize player mode
