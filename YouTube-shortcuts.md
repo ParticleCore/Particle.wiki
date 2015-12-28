@@ -6,19 +6,26 @@ The following lists represent the currently supported shortcuts for the YouTube 
 ###Global shortcuts
 Keys|Function
 :--------|:-----------
+`f` | Enter/exit fullscreen
+`k` | Play / pause video
+`Esc` | Exit fullscreen
+`0 to 9` | Skip to X0% of the video (1 = 10%, 9 = 90%)
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25
+`Shift + m` | Mute / unmute video
+`Shift + k` | Play / pause video
 `Shift + p` | Load previous video
 `Shift + n` | Load next video
-`Shift + m` | Mute/unmute video
-`Shift + k` | Play/pause video
-`f` | Enter/exit fullscreen
-`0 to 9` | Skip to X0% of the video (1 = 10%, 9 = 90%)
+`Alt + Left arrow` | Load previous video
+`Alt + Right arrow` | Load next video
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
 `Shift + c` | Toggle subtitles/CC
-`Spacebar` | Play/pause video
+`Enter` | Play / pause video
+`Spacebar` | Play / pause video
+`Home` | Skip to start of video
+`End` | Skip to end of video
 `Left arrow` | Skip behind 5s
 `Right arrow` | Skip ahead 5s
 `Up arrow` | Increase volume by 5%
