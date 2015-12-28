@@ -11,7 +11,7 @@ Keys|Function
 `l` | Skip ahead 10s
 `k` | Play / pause video
 `Esc` | Exit fullscreen
-`0 to 9` | Skip to X0% of the video (1 = 10%, 9 = 90%)
+`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25
 `Shift + m` | Mute / unmute video
