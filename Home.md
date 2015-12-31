@@ -25,6 +25,7 @@ Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan
 Chinese (Taiwan) | [aee1027](https://github.com/aee1027)
 Dutch | [Nhoise](https://github.com/Nhoise)
 French | [Nathan](https://github.com/Tmnath)
+German | [dhet](https://github.com/dhet)
 Italian | [Patrick Gazzola](https://github.com/gzz93)
 Polish | [Piotr Żółtowski](https://github.com/Piter432)
 Portuguese (Brazil) | [mauriciocolli](https://github.com/mauriciocolli)
