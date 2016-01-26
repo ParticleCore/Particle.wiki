@@ -286,7 +286,7 @@ The HTML5 player will be used by default whenever it is possible. Disabling this
 
 ###<a name="default_quality"/>Default video quality
 
-Set your preferred video quality and the player will load by default the selected quality or closest to it if the chosen quality not available.
+Set your preferred video quality and the player will load by default the selected quality or closest to it if the chosen quality is not available.
 
 -
 
