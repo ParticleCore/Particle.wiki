@@ -7,7 +7,8 @@
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
 >[Enable subscription playlist](#sub_playlist)  
 >[Enable infinite scroll in feeds](#infinite_scroll)  
->[Enable sidebar mode](#sidebar_on)  
+>[Enable sidebar mode](#sidebar_on) _Deprecated_  
+>[Enable pop-out mode](#popout_on)  
 >[Remove autoplay up next](#remove_autoplay)  
 >[Disable SPF](#spf_off)  
 >[Default channel page](#channel_page)  
@@ -50,8 +51,9 @@
 >[Enable playlist autoplay control](#playlist_autoplay)  
 >[Enable reverse playlist control](#playlist_reverse)  
 > **Layout**  
+>[Pop-out player size](#popout_size)  
 >[Comment section](#comments)  
->[Sidebar mode alignment](#sidebar_align)  
+>[Sidebar mode alignment](#sidebar_align) _Deprecated_  
 >[Compact title in video description](#video_title)  
 >[Short video description buttons](#labelless_buttons)  
 >[Show link with number of uploaded videos](#upload_counter)  
@@ -96,7 +98,7 @@ When you click on the YouTube logo (usually located on the top left corner of th
 
 ###<a name="sub_playlist"/>Enable subscription playlist
 
-This feature will place a new button in your subscription feed, clicking on it will load the most recent videos in your subscription feed into a playlist with up to a maximum of 20 videos.
+This feature will place a new button in your subscription feed, clicking on it will load the most recent videos in your subscription feed into a playlist with up to a maximum of 20 videos.  
 <img title="Subscription playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/subscription%20playlist.png" width="640" height="238">
 
 
@@ -110,10 +112,20 @@ This feature will allow you to scroll down your feeds non-stop (almost if your i
 
 ###<a name="sidebar_on"/>Enable sidebar mode
 
+
+>_Deprecated feature as of 1.0.9_
+
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in sidebar mode.
-<img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20sidebar.png" width="640" height="238">
+
 -
 
+
+###<a name="popout_on"/>Enable Pop-out mode
+
+A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in pop-out mode.  
+The user can set his preferred window size via the [Pop-out player size](https://github.com/ParticleCore/Particle/wiki/Features/_edit#popout_size) feature.  
+<img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20popout.png" width="640" height="238">
+-
 ###<a name="remove_autoplay"/>Remove autoplay up next
 
 The autoplay up next suggested video feature will be removed. This feature shouldn't be confused with playlist autoplay.
@@ -334,13 +346,22 @@ A button will appear in playlists which will allow you to reverse the order of t
 <img title="Reverse playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/reverse%20playlist.png" width="640" height="238">
 -
 
-###<a name="comments"/>Comment section
+###<a name="playlist_reverse"/>Enable reverse playlist control
 
-Depending on the user choice, the comment section will either be hidden (can become visible via a button provided in its place) or completely removed, if the user wants YouTube to use as less resources as possible.  
-<img title="Comment section" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/comment%20section.png" width="640" height="238">
+A button will appear in playlists which will allow you to reverse the order of the current playlist.  
+<img title="Reverse playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/reverse%20playlist.png" width="640" height="238">
+-
+
+###<a name="popout_size"/>Pop-out player size
+
+This feature allows you to set a default size (width) of your pop-out window. The correct height will be automatically calculated according to the inserted width following a 16/9 AR.  
+
 -
 
 ###<a name="sidebar_align"/>Sidebar mode alignment
+
+
+>_Deprecated feature as of 1.0.8_ 
 
 Depending on your choice, whenever you open a video in sidebar mode it will align on your monitor (or not) according to your choice.  
 
