@@ -124,7 +124,10 @@ A new button will appear whenever you move your mouse over video thumbnails. Cli
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in pop-out mode.  
 The user can set his preferred window size via the [Pop-out player size](https://github.com/ParticleCore/Particle/wiki/Features/_edit#popout_size) feature.  
-<img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20popout.png" width="640" height="238">
+<img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20popout.png" width="640" height="238">  
+
+_In Chrome the pop-out will be reused only if it is being launched from the tab that first opened the pop-out, this is a browser issue and can only be fixed by the Chrome team_  
+
 -
 ###<a name="remove_autoplay"/>Remove autoplay up next
 
