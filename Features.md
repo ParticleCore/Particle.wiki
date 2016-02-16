@@ -122,7 +122,8 @@ A new button will appear whenever you move your mouse over video thumbnails. Cli
 ###<a name="popout_on"/>Enable Pop-out mode
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in pop-out mode.  
-The user can set his preferred window size via the [Pop-out player size](https://github.com/ParticleCore/Particle/wiki/Features/_edit#popout_size) feature.  
+The user can set his preferred window size via the [Pop-out player size](https://github.com/ParticleCore/Particle/wiki/Features/_edit#popout_size) feature.
+The window itself can be moved around directly from within the player, simply click over the player and move the mouse around to a position of your preference.    
 <img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20popout.png" width="640" height="238">  
 
 _In Chrome the pop-out will be reused only if it is being launched from the tab that first opened the pop-out, this is a browser issue and can only be fixed by the Chrome team_  
@@ -224,7 +225,7 @@ Advertisement will be allowed only for videos belonging to channels that you are
 Whenever you want to scroll down to read more comments, but you don't want to miss anything from the video, the player will follow you along the sidebar automatically whenever 50% of the default video position is no longer visible.  
 <img title="Floating player" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player.png" width="640" height="238">  
 
-You can also move the player to any position you desire or set it to the default sidebar aligned behavior. To move the player press and hold the mouse button on the move button/icon, drag to the position you like and then release the mouse button.  
+You can also move the player to any position you desire or set it to the default sidebar aligned behavior. To move the player press and hold the mouse directly on the video, drag to the position you like and then release the mouse button.  
 <img title="Floating player move" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player%20move.png" width="640" height="238">  
 -
 
