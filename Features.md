@@ -7,7 +7,6 @@
 >[YouTube logo redirects to subscriptions](#logo_redirect)  
 >[Enable subscription playlist](#sub_playlist)  
 >[Enable infinite scroll in feeds](#infinite_scroll)  
->[Enable sidebar mode](#sidebar_on) _Deprecated_  
 >[Enable pop-out mode](#popout_on)  
 >[Remove autoplay up next](#remove_autoplay)  
 >[Disable SPF](#spf_off)  
@@ -29,6 +28,7 @@
 >[Disable advertisements in the video page](#video_ads)  
 >[Enable advertisements only in videos from subscribed channels](#subs_ads_on)  
 >[Player always visible when reading comments](#floating_player)  
+>[Floating player width](#floating_player_width)  
 >[Autoplay videos](#video_autoplay)  
 >[Disable subtitles and CC](#subtitles_off)  
 >[Disable annotations](#annotations_off)  
@@ -47,7 +47,6 @@
 >[Fit to page in theater mode](#fit_to_page)  
 >[Fit to page max width](#fit_max_width)  
 > **Playlists**  
->[Separate playlist from player](#separate_playlist) _Deprecated_  
 >[Enable playlist autoplay control](#playlist_autoplay)  
 >[Enable reverse playlist control](#playlist_reverse)  
 > **Layout**  
@@ -229,12 +228,17 @@ You can also move the player to any position you desire or set it to the default
 <img title="Floating player move" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/floating%20player%20move.png" width="640" height="238">  
 -
 
+###<a name="floating_player_width"/>Floating player width
+
+Allows you to change the size of the player when floating over the comments area  
+<img title="Video autoplay" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/resize%20floater.png" width="640" height="238">
+-
+
 ###<a name="video_autoplay"/>Autoplay videos
 
 Videos will play automatically whenever you open a new video or visit channel pages that contain trailer videos.  
 <img title="Video autoplay" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/player%20autoplay.png" width="640" height="238">
 -
-
 ###<a name="subtitles_off"/>Disable subtitles and CC
 
 Subtitles and Closed Captions will no longer be displayed automatically or not at all.  
