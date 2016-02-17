@@ -324,13 +324,13 @@ When watching videos in normal mode, the player and page will no longer increase
 
 ###<a name="fit_to_page"/>Fit to page in theater mode
 
-When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width (default 1280px).  
+When watching videos in theater mode the player will adjust itself to the max available width the browser has or max user width. Default value is 1280px.  
 <img title="Fit to page" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/fit%20to%20page.png" width="640" height="238">
 -
 
 ###<a name="fit_max_width"/>Fit to page max width
 
-When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach (default 1280px).  
+When <a href="#fit_to_page">Fit to page in theater mode</a> is enabled, this option will allow you to limit the maximum width the player is allowed to reach in either pixels (1280px, for example) or percentages (80%, for example). Default value is 1280px.  
 
 -
 
