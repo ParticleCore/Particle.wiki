@@ -231,7 +231,8 @@ You can also move the player to any position you desire or set it to the default
 
 ###<a name="floating_player_width"/>Floating player width
 
-Allows you to change the size of the player when floating over the comments area. The minimum width is 350px.  
+Allows you to change the size of the player when floating over the comments area.  
+The minimum width is 350px and the smaller the size the less buttons are visible (default YouTube behavior)    
 <img title="Video autoplay" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/resize%20floater.png" width="640" height="238">
 -
 
