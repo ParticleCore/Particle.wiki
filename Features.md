@@ -34,6 +34,7 @@
 >[Disable annotations](#annotations_off)  
 >[Disable share panel when video ends](#share_panel_off)  
 >[Memorize audio volume](#remember_volume)  
+>[Disable YouTube loudness normalisation](#disable_normalisation)  
 >[Player shortcuts always active](#shortcuts_on)  
 >[Memorize player mode](#remember_mode)  
 >[Change volume with mouse wheel](#wheel_volume)  
@@ -261,6 +262,11 @@ The share panel will no longer open automatically whenever the video stops playi
 ###<a name="remember_volume"/>Memorize audio volume
 
 Videos will remember the volume setting you last changed to.  
+
+-
+###<a name="disable_normalisation"/>Disable YouTube loudness normalisation
+
+YouTube provides loudness normalisation on the client side, however this does not work well most of the time resulting in plenty of videos playing too low to enjoy. When this option is enabled the videos will play at the volume the video author intended to play.  
 
 -
 
