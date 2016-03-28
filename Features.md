@@ -381,6 +381,12 @@ Depending on your choice, whenever you open a video in sidebar mode it will alig
 
 -
 
+###<a name="comments"/>Comment section
+
+Depending on your choice, the comment section will either be visible as it is by default on YouTube, hidden with a button in its place to load the comments whenever the user wants or removed completely.  
+
+-
+
 ###<a name="video_title"/>Compact title in video description
 
 Extensive video titles will not break into new lines, instead the excess will be hidden and replaced by three dots (...) which will indicate when a title is longer than the visible text.  
