@@ -360,12 +360,6 @@ A button will appear in playlists which will allow you to reverse the order of t
 <img title="Reverse playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/reverse%20playlist.png" width="640" height="238">
 -
 
-###<a name="playlist_reverse"/>Enable reverse playlist control
-
-A button will appear in playlists which will allow you to reverse the order of the current playlist.  
-<img title="Reverse playlist" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/reverse%20playlist.png" width="640" height="238">
--
-
 ###<a name="popout_size"/>Pop-out player size
 
 This feature allows you to set a default size (width) of your pop-out window. The correct height will be automatically calculated according to the inserted width following a 16/9 AR.  
