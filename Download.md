@@ -1,7 +1,7 @@
 ##Firefox
 
-#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) (hosted outside AMO store)  
-#####[AMO store](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)
+#####[AMO store](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)  
+#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) (hosted on GitHub, outside AMO store)
 
 ##Chrome
 
