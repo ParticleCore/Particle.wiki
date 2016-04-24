@@ -287,7 +287,7 @@ The last player mode you used (theater or normal) will persist whenever you retu
 
 ###<a name="wheel_volume"/>Change volume with mouse wheel
 
-Use your mouse wheel to increase or decrease the video volume in steps of 5 up to the max of 100 volume setting.  
+Use your mouse wheel to increase or decrease the video volume in steps of 5 up to the max of 100 volume setting. During the volume change the player's volume slider will become visible to provide a better representation of the current volume level that is being set.  
 
 -
 
