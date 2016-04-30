@@ -1,6 +1,9 @@
 #Restore settings
 
-YouTube + v1.2.4 is now a WebExtension and as a result of this transition any previous settings need to be restored manually.  
+ **This page is a placeholder for the upcoming web extension transition**  
+ **Do not mind this page until this bold message is removed**  
+
+YouTube + vX.X.X is now a WebExtension and as a result of this transition any previous settings need to be restored manually.  
 
 To restore your previous YT+ settings follow these steps:
 
