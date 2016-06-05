@@ -70,7 +70,8 @@
 >[Seek map](#adv_seek) _Deprecated_  
 >[Open thumbnail](#adv_thumbnail)  
 >[Take screenshot](#adv_screenshot)  
->[Sidebar mode](#adv_sidebar)  
+>[Sidebar mode](#adv_sidebar) _Deprecated_  
+>[Pop-out video](#adv_popout)  
 >[Fullbrowser mode](#adv_fullbrowser)  
 >[Cinema mode](#adv_cinema)  
 >[Frame by frame](#adv_frame)
@@ -460,7 +461,16 @@ While the video is playing, an image taken from the video at the moment the butt
 
 ###<a name="adv_sidebar"/>Sidebar mode
 
+
+>_Deprecated feature as of 1.0.9_
+
 Allows you to open the current video or playlist in sidebar mode.  
+
+-
+
+###<a name="adv_popout"/>Pop-out video
+
+Allows you to open the current video in a pop-out window.  
 
 -
 
