@@ -128,6 +128,8 @@ The user can set his preferred window size via the [Pop-out player size](https:/
 The window itself can be moved around directly from within the player, simply click over the player and move the mouse around to a position of your preference.    
 <img title="Sidebar mode" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/open%20in%20popout.png" width="640" height="238">  
 
+TIP: If you want to keep the pop-out window always on top I am sorry but the browsers do not offer this ability for extensions, however there are great light and small macros that offer this functionality. Personally I have been using the _Always on Top_ macro by [labnol](http://www.labnol.org/software/tutorials/keep-window-always-on-top/5213/) since this feature has been launched and it is working well ever since. To make the pop-out window always on top with the macro running simply select the window and press Ctrl+Space. To revert its state select the window and press the same key combination again. This macro also works for any window you would like to have always on top.  
+
 _In Chrome the pop-out will be reused only if it is being launched from the tab that first opened the pop-out, this is a browser issue and can only be fixed by the Chrome team_  
 
 -
@@ -471,6 +473,8 @@ Allows you to open the current video or playlist in sidebar mode.
 ###<a name="adv_popout"/>Pop-out video
 
 Allows you to open the current video in a pop-out window.  
+
+TIP: If you want to keep the pop-out window always on top I am sorry but the browsers do not offer this ability for extensions, however there are great light and small macros that offer this functionality. Personally I have been using the _Always on Top_ macro by [labnol](http://www.labnol.org/software/tutorials/keep-window-always-on-top/5213/) since this feature has been launched and it is working well ever since. To make the pop-out window always on top with the macro running simply select the window and press Ctrl+Space. To revert its state select the window and press the same key combination again. This macro also works for any window you would like to have always on top.  
 
 -
 
