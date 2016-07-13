@@ -2,9 +2,13 @@
 
 *Note: Due to the constant changes in the Material Layout these instructions might require an update, if such is the case please let me know in the issue tracker: https://github.com/ParticleCore/Particle/issues/new*
 
-First click on the 3 vertical dots button located on the top right of the YouTube page and then click on "Restore classic YouTube"
+Click on the exit button located on the bottom left of the YouTube page
 
-![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material.png)
+![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material2.png)
+
+Or click on the 3 vertical dots button located on the top right of the YouTube page and then click on "Restore classic YouTube"
+
+![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material1.png)
 
 
 
