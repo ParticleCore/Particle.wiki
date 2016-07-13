@@ -1,0 +1,10 @@
+# Instructions for restoring classic YouTube
+
+*Note: Due to the constant changes in the Material Layout these instructions might require an update, if such is the case please let me know in the issue tracker: https://github.com/ParticleCore/Particle/issues/new*
+
+First click on the 3 vertical dots button located on the top right of the YouTube page and then click on "Restore classic YouTube"
+
+![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material.png)
+
+
+
