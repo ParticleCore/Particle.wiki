@@ -1,9 +1,11 @@
 #Restore settings
 
- **This page is a placeholder for the upcoming web extension transition**  
- **Do not mind this page until this bold message is removed**  
 
-YouTube + vX.X.X is now a WebExtension and as a result of this transition any previous settings need to be restored manually.  
+YouTube + v1.4.1 is now a WebExtension and as a result of this transition any previous settings need to be restored manually.  
+
+https://bugzilla.mozilla.org/show_bug.cgi?id=1214790
+
+https://discourse.mozilla-community.org/t/updating-users-from-sdk-based-extension-to-webextension/9974
 
 To restore your previous YT+ settings follow these steps:
 
@@ -23,5 +25,8 @@ To restore your previous YT+ settings follow these steps:
  - Click the 💾 (floppy disk) icon next to the `Reset` button
  - Paste the text you copied previously
  - Click `Save and load`
+ - Restart Firefox to 
 
 Your previous settings are now restored
+
+NOTE: The webextension information box will show up again after importing your previous settings and this is normal, just click the close button.
