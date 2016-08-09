@@ -14,7 +14,7 @@ To restore your previous YT+ settings follow these steps:
  - In the `Application Basics` table click the `Show Folder` button
  - A desktop window will open
  - In that window open the folder `jetpack`
- - Open the folder `particle@particlecore.github.io`
+ - Open the folder `particle@particlecore.github.io` (or `unlisted-particle@particlecore.github.io`)
  - Open the folder `simple-storage`
  - Open the file `store.json` with any text editor
  - Delete `{"particleSettings":` in the beginning
