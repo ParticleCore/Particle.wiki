@@ -1,4 +1,4 @@
-YouTube Plus is now a Webextension in Firefox.
+### YouTube Plus is now a Webextension for Firefox add-on users
 
 Unfortunately there is no method available to import your previous settings automatically:
 
