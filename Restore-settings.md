@@ -19,7 +19,7 @@ To restore your previous YT+ settings follow these steps:
  - Open the file `store.json` with any text editor
  - Delete `{"particleSettings":` in the beginning
  - Replace `}}` with `}` in the end of the file
- - Copy all the text
+ - Copy all the remaining text
  - Return to your Firefox browser and open a YouTube page
  - Open the YT+ settings by clicking the dark triangle located on the top right of your page
  - Click the 💾 (floppy disk) icon next to the `Reset` button
