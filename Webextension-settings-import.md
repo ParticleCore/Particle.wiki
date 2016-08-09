@@ -14,7 +14,7 @@ Please follow this guide to import your previous settings to the new YouTube Plu
  - Click on the `Show Folder` button located in the `Application Basics` table
  - In the opened window open the folder named `jetpack`, then `particle@particlecore.github.io` and finally `simple-storage`
  - Open the file named `store.json` with any text editor
- - Copy **everything that is between, and only between** `{"particleSettings":` and the `}` at the end
+ - Copy **everything that is between, and only between** the `{"particleSettings":` at the start and the `}` at the end
  - Return to Firefox and open the YouTube Plus settings menu
  - Click on the floppy disk icon 💾 (left of the `Reset`button)
  - Delete the current settings located inside the text area and paste the settings you copied from the previous file
