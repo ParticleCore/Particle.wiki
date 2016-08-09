@@ -25,7 +25,7 @@ To restore your previous YT+ settings follow these steps:
  - Click the 💾 (floppy disk) icon next to the `Reset` button
  - Paste the text you copied previously
  - Click `Save and load`
- - Restart Firefox to 
+ - Restart Firefox
 
 Your previous settings are now restored
 
