@@ -23,7 +23,7 @@ To restore your previous YT+ settings follow these steps:
  - Return to your Firefox browser and open a YouTube page
  - Open the YT+ settings by clicking the dark triangle located on the top right of your page
  - Click the 💾 (floppy disk) icon next to the `Reset` button
- - Paste the text you copied previously
+ - Replace the current settings with the settings you copied previously
  - Click `Save and load`
  - Restart Firefox
 
