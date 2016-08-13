@@ -4,7 +4,7 @@ Before reporting please follow the troubleshooting guide first, it contains step
 
 ## Troubleshooting
 
-- This extension is only being supported for Firefox 38+ and Chrome 42+, there are no plans to support any other browser in the future. If you are using a different browser then try running the extension in one of the two supported versions.
+- This extension is only being supported for Firefox 48+ and Chrome 42+, there are no plans to support any other browser in the future. If you are using a different browser then try running the extension in one of the two supported versions.
 
  - If the problem still persists move to the next step.
 
