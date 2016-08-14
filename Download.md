@@ -1,7 +1,7 @@
 ##Firefox
 
 #####[AMO store](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)  
-#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) (hosted on GitHub, outside AMO store)
+#####[Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) (hosted on GitHub, outside AMO store. Read the installation instructions [here](#install_addon))
 
 ##Chrome
 
@@ -14,3 +14,11 @@
 #####[Greasy Fork](https://greasyfork.org/en/scripts/9932-youtube)
 
 #####[OpenUserJS](https://openuserjs.org/scripts/ParticleCore/YouTube_+)
+
+---
+###<a name="install_addon">How to install add-on from Github
+ - Click on the add-on link and save it on your computer
+ - Open Firefox and enter `about:addons` in the url bar
+ - Click on the cogwheel **⚙** button next to the search bar on the top right
+ - Select `Install add-on from file` and select the add-on you saved in your computer
+ - Click `Install` once the add-on signature verification finishes 
