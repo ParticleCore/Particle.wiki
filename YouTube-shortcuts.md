@@ -24,7 +24,8 @@ Keys|Function
 `o` | Change subtitles/CC text opacity
 `w` | Change subtitles/CC window opacity
 `=` | Increase subtitles/CC text size (English keyboard)
-`-` | Decrease subtitles/CC text size (English keyboard)
+`+` | Increase subtitles/CC text size (European keyboard) (not numeric key)
+`-` | Decrease subtitles/CC text size (not numeric key)
 `0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
 `Spacebar` | Play / pause video
 `Home` | Skip to start of video
