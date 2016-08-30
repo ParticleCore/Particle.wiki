@@ -38,7 +38,7 @@
 >[Player shortcuts always active](#shortcuts_on)  
 >[Memorize player mode](#remember_mode)  
 >[Change volume with mouse wheel](#wheel_volume)  
->[Disable DASH playback](#dash_off)  
+>[Disable DASH playback](#dash_off) _Deprecated_  
 >[Disable HFR (60fps)](#hfr_off)  
 >[Use the HTML5 player when possible](#force_html5)  
 >[Default video quality](#default_quality)  
@@ -295,6 +295,8 @@ Use your mouse wheel to increase or decrease the video volume in steps of 5 up t
 -
 
 ###<a name="dash_off"/>Disable DASH playback
+
+>_Deprecated feature as of 1.5.0_
 
 DASH ([Dynamic Adaptive Streaming over HTTP](http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP)) playback will be disabled, allowing YouTube to buffer videos without stopping, but the only available quality options with DASH disabled are 720p and below with no 60fps.  
 _Constant buffering no longer works in Chrome._  
