@@ -265,6 +265,7 @@ The share panel will no longer open automatically whenever the video stops playi
 ###<a name="remember_volume"/>Memorize audio volume
 
 Videos will remember the volume setting you last changed to. This is useful for users using browser settings which remove temporary browsing data (incognito mode, for example) or to prevent the setting itself from resetting after its expiration date.  
+Disabling this setting allows YouTube to handle it, it does not reset your audio volume.  
 
 -
 ###<a name="disable_normalisation"/>Disable YouTube loudness normalisation
