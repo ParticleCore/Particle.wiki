@@ -19,6 +19,8 @@ Keys|Function
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
+`,` | Skip one frame forward (Video must be paused)
+`.` | Skip one frame backwards (Video must be paused)
 `c` | Toggle subtitles/CC
 `b` | Change subtitles/CC background
 `o` | Change subtitles/CC text opacity
