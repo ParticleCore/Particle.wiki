@@ -74,7 +74,8 @@
 >[Pop-out video](#adv_popout)  
 >[Fullbrowser mode](#adv_fullbrowser)  
 >[Cinema mode](#adv_cinema)  
->[Frame by frame](#adv_frame)
+>[Frame by frame](#adv_frame) _Deprecated_ (YouTube already has it, see [YouTube shortcuts](https://github.com/ParticleCore/Particle/wiki/YouTube-shortcuts))  
+>[YouTube shortcuts list](#yt_shortcuts)
 
 -
 
@@ -495,7 +496,16 @@ Whenever the video starts playing the entire page will turn dark around the play
 
 ###<a name="adv_frame"/>Frame by frame
 
+>_Deprecated feature as of 1.5.7_
+
 While active, this option will allow you to accurately skip single frames ahead or behind. While pressing the Shift key, use the keyboard right and left arrows to navigate to the next or previous frames.  
 If during 60fps videos it looks like you are only changing frames after you press the arrow key twice then this is because the video was recorded at 60fps, but the original video source (mostly games) was not running at 60fps.   
+
+-
+
+###<a name="yt_shortcuts"/>YouTube shortcuts list
+
+This feature is temporarily being used as a link to the YouTube shortcuts list, it will eventually show a modal window on the YouTube page without having to leave.
+Lists all known YouTube shortcuts to help users take advantage of their keyboard for more a productive viewing experience.  
 
 -
