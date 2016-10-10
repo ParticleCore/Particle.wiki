@@ -1,21 +1,8 @@
 ##YouTube shortcuts
 The following lists represent the currently supported shortcuts for the YouTube player.  
- - `Global shortcuts` can be used from anywhere in the YouTube page except when the user has an input area selected (reply area, search area, etc.)  
  - `Local shortcuts` can only be used when the player is selected. These shortcuts can be used globally only if the user enables the [Player shortcuts always active](https://github.com/ParticleCore/Particle/wiki/Features#shortcuts_on) feature  
+ - `Global shortcuts` can be used from anywhere in the YouTube page except when the user has an input area selected (reply area, search area, etc.)  
 
-###Global shortcuts
-Keys|Function
-:--------|:-----------
-`f` | Enter/exit fullscreen
-`j` | Skip behind 10s
-`l` | Skip ahead 10s
-`k` | Play / pause video
-`m` | Mute / unmute video
-`Esc` | Exit fullscreen
-`Shift + ,` | Reduce playback rate by 0.25
-`Shift + .` | Increase playback rate by 0.25
-`Shift + p` | Load previous video
-`Shift + n` | Load next video
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
@@ -37,5 +24,18 @@ Keys|Function
 `Up arrow` | Increase volume by 5%
 `Down arrow` | Decrease volume by 5%
 
+###Global shortcuts
+Keys|Function
+:--------|:-----------
+`f` | Enter/exit fullscreen
+`j` | Skip behind 10s
+`l` | Skip ahead 10s
+`k` | Play / pause video
+`m` | Mute / unmute video
+`Esc` | Exit fullscreen
+`Shift + ,` | Reduce playback rate by 0.25
+`Shift + .` | Increase playback rate by 0.25
+`Shift + p` | Load previous video
+`Shift + n` | Load next video
 
  With time some of these shortcuts might become deprecated and others added, if such is the case with any you might find (missing or non functioning) please let me know so that I can update the lists accordingly.
