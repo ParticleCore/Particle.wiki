@@ -21,8 +21,8 @@ Thank you to the people that have contributed to the translations:
 Language|Translators
 :--------|:-----------
 Bulgarian | [AdmiralAnimE](https://github.com/AdmiralAnimE)
-Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html)
-Chinese (Taiwan) | [aee1027](https://github.com/aee1027), [fireattack](https://github.com/fireattack), [YFdyh000](https://github.com/yfdyh000)
+Chinese | [Chi Lei](https://github.com/lychichem) , [細細粒](http://www.kafan.cn/space-uid-733323.html) , [Shevchenko](http://www.kafan.cn/space-uid-2813.html), [YFdyh000](https://github.com/yfdyh000)
+Chinese (Taiwan) | [aee1027](https://github.com/aee1027), [fireattack](https://github.com/fireattack)
 Dutch | [Nhoise](https://github.com/Nhoise), [Nils](https://github.com/noodle-)
 English (US) | [YFdyh000](https://github.com/yfdyh000)
 French | [Nathan](https://github.com/Tmnath)
