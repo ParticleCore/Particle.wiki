@@ -21,4 +21,4 @@
  - Open Firefox and enter `about:addons` in the url bar
  - Click on the cogwheel **⚙** button next to the search bar on the top right
  - Select `Install add-on from file` and select the add-on you saved in your computer
- - Click `Install` once the add-on signature verification finishes 
+ - Click `Install` after the add-on signature verification finishes 
