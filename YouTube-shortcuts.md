@@ -2,12 +2,14 @@
 The following lists represents the currently supported shortcuts for the YouTube player.  
  - `Local shortcuts` can only be used when the player is selected. These shortcuts can be used globally only if the user enables the [Player shortcuts always active](https://github.com/ParticleCore/Particle/wiki/Features#shortcuts_on) feature  
  - `Global shortcuts` can be used from anywhere in the YouTube page except when the user has an input area selected (reply area, search area, etc.)  
+ - `QWERTY` and `AZERTY` are distinct keyboard layouts, use the respective shortcut key for the keyboard layout you are using
 
 ###Local shortcuts
 Keys|Function
 :--------|:-----------
 `,` | Skip one frame forward (Video must be paused)
-`.` | Skip one frame backwards (Video must be paused)
+`.` | Skip one frame backwards (Video must be paused) `QWERTY`
+`;` | Skip one frame backwards (Video must be paused) `AZERTY`
 `c` | Toggle subtitles/CC
 `b` | Change subtitles/CC background
 `o` | Change subtitles/CC text opacity
@@ -34,7 +36,8 @@ Keys|Function
 `m` | Mute / unmute video
 `Esc` | Exit fullscreen
 `Shift + ,` | Reduce playback rate by 0.25
-`Shift + .` | Increase playback rate by 0.25
+`Shift + .` | Increase playback rate by 0.25 `QWERTY`
+`Shift + .` | Increase playback rate by 0.25 `AZERTY`
 `Shift + p` | Load previous video
 `Shift + n` | Load next video
 
