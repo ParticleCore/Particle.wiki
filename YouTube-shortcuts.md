@@ -41,7 +41,7 @@ Keys|Function
 `Esc` | Exit fullscreen
 `Shift + ,` | Reduce playback rate by 0.25
 `Shift + .` | Increase playback rate by 0.25 `QWERTY`
-`Shift + .` | Increase playback rate by 0.25 `AZERTY`
+`Shift + ;` | Increase playback rate by 0.25 `AZERTY`
 `Shift + p` | Load previous video
 `Shift + n` | Load next video
 
