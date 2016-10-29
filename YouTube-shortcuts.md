@@ -5,44 +5,40 @@ The following lists represents the currently supported shortcuts for the YouTube
  - `En` English keyboard layout  
  - `Eu` European keyboard layout  
  - `NNK` not numpad key
- - `QWERTY` and `AZERTY` are distinct keyboard layouts, use the respective shortcut key for the keyboard layout you are using
 
 ###Local shortcuts
-Keys|Function
-:--------|:-----------
-`,` | Skip one frame forward (Video must be paused)
-`.` | Skip one frame backwards (Video must be paused) `QWERTY`
-`;` | Skip one frame backwards (Video must be paused) `AZERTY`
-`c` | Toggle subtitles/CC
-`b` | Change subtitles/CC background
-`o` | Change subtitles/CC text opacity
-`w` | Change subtitles/CC window opacity
-`=` | Increase subtitles/CC text size `En` `QWERTY` or `AZERTY`
-`+` | Increase subtitles/CC text size `Eu` `NNK` `QWERTY`
-`-` | Decrease subtitles/CC text size `NNK` `QWERTY`
-`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9) `QWERTY`
-`& to à` | Skip to X0% of the video (X is a number from 0 to 9) `AZERTY`
-`Spacebar` | Play / pause video
-`Home` | Skip to start of video
-`End` | Skip to end of video
-`Left arrow` | Skip behind 5s
-`Right arrow` | Skip ahead 5s
-`Up arrow` | Increase volume by 5%
-`Down arrow` | Decrease volume by 5%
+Keys `QWERTY`|`AZERTY`|Function
+:--|:-:|:--
+`,` || Skip one frame forward (Video must be paused)
+`.` |`;`| Skip one frame backwards (Video must be paused)
+`c` || Toggle subtitles/CC
+`b` || Change subtitles/CC background
+`o` || Change subtitles/CC text opacity
+`w` || Change subtitles/CC window opacity
+`=` |`=`| Increase subtitles/CC text size `En`
+`+` || Increase subtitles/CC text size `Eu` `NNK`
+`-` || Decrease subtitles/CC text size `NNK`
+`0 to 9` |`& to à`| Skip to X0% of the video (X is a number from 0 to 9)
+`Spacebar` || Play / pause video
+`Home` || Skip to start of video
+`End` || Skip to end of video
+`Left arrow` || Skip behind 5s
+`Right arrow` || Skip ahead 5s
+`Up arrow` || Increase volume by 5%
+`Down arrow` || Decrease volume by 5%
 
 ###Global shortcuts
-Keys|Function
-:--------|:-----------
-`f` | Enter/exit fullscreen
-`j` | Skip behind 10s
-`l` | Skip ahead 10s
-`k` | Play / pause video
-`m` | Mute / unmute video
-`Esc` | Exit fullscreen
-`Shift + ,` | Reduce playback rate by 0.25
-`Shift + .` | Increase playback rate by 0.25 `QWERTY`
-`Shift + ;` | Increase playback rate by 0.25 `AZERTY`
-`Shift + p` | Load previous video
-`Shift + n` | Load next video
+Keys `QWERTY`|`AZERTY`|Function
+:--|:-:|:--
+`f` || Enter/exit fullscreen
+`j` || Skip behind 10s
+`l` || Skip ahead 10s
+`k` || Play / pause video
+`m` || Mute / unmute video
+`Esc` || Exit fullscreen
+`Shift + ,` || Reduce playback rate by 0.25
+`Shift + .` |`Shift + ;`| Increase playback rate by 0.25
+`Shift + p` || Load previous video
+`Shift + n` || Load next video
 
  With time some of these shortcuts might become deprecated and others added, if such is the case with any you might find (missing or non functioning) please let me know so that I can update the lists accordingly.
