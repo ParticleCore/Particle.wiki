@@ -2,6 +2,7 @@
 The following lists represents the currently supported shortcuts for the YouTube player.  
  - `Local shortcuts` can only be used when the player is selected. These shortcuts can be used globally only if the user enables the [Player shortcuts always active](https://github.com/ParticleCore/Particle/wiki/Features#shortcuts_on) feature  
  - `Global shortcuts` can be used from anywhere in the YouTube page except when the user has an input area selected (reply area, search area, etc.)  
+ - `En` means English keyboard layout, `Eu` means European keyboard layout and `NNK` means not numpad key
  - `QWERTY` and `AZERTY` are distinct keyboard layouts, use the respective shortcut key for the keyboard layout you are using
 
 ###Local shortcuts
@@ -14,9 +15,9 @@ Keys|Function
 `b` | Change subtitles/CC background
 `o` | Change subtitles/CC text opacity
 `w` | Change subtitles/CC window opacity
-`=` | Increase subtitles/CC text size (English keyboard)
-`+` | Increase subtitles/CC text size (European keyboard) (not numeric key)
-`-` | Decrease subtitles/CC text size (not numeric key)
+`=` | Increase subtitles/CC text size `En` `QWERTY` or `AZERTY`
+`+` | Increase subtitles/CC text size `Eu` `NNK` `QWERTY`
+`-` | Decrease subtitles/CC text size `NNK` `QWERTY`
 `0 to 9` | Skip to X0% of the video (X is a number from 0 to 9) `QWERTY`
 `& to à` | Skip to X0% of the video (X is a number from 0 to 9) `AZERTY`
 `Spacebar` | Play / pause video
