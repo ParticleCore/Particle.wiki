@@ -17,7 +17,8 @@ Keys|Function
 `=` | Increase subtitles/CC text size (English keyboard)
 `+` | Increase subtitles/CC text size (European keyboard) (not numeric key)
 `-` | Decrease subtitles/CC text size (not numeric key)
-`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9)
+`0 to 9` | Skip to X0% of the video (X is a number from 0 to 9) `QWERTY`
+`& to à` | Skip to X0% of the video (X is a number from 0 to 9) `AZERTY`
 `Spacebar` | Play / pause video
 `Home` | Skip to start of video
 `End` | Skip to end of video
