@@ -124,6 +124,8 @@ A new button will appear whenever you move your mouse over video thumbnails. Cli
 
 ###<a name="popout_on"/>Enable Pop-out mode
 
+_WARNING: For this feature to work correctly your browser settings must not block or modify normal pop-out behavior_
+
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will open the video in pop-out mode.  
 The user can set his preferred window size via the [Pop-out player size](https://github.com/ParticleCore/Particle/wiki/Features/_edit#popout_size) feature.
 The window itself can be moved around directly from within the player, simply click over the player and move the mouse around to a position of your preference.    
@@ -368,6 +370,8 @@ A button will appear in playlists which will allow you to reverse the order of t
 -
 
 ###<a name="popout_size"/>Pop-out player size
+
+_WARNING: For this feature to work correctly your browser settings must not block or modify normal pop-out behavior_
 
 This feature allows you to set a default size (width) of your pop-out window. The correct height will be automatically calculated according to the inserted width following a 16/9 AR.  
 
