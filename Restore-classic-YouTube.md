@@ -2,7 +2,7 @@
 
 *Note: Due to the constant changes in the Material Layout these instructions might require an update, if such is the case please let me know in the issue tracker: https://github.com/ParticleCore/Particle/issues/new*
 
-Click on the exit button located on the bottom left of the YouTube page
+Click on the exit button located on the bottom left or bottom right of the YouTube page
 
 ![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material2.png)
 
