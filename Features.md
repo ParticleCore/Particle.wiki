@@ -309,7 +309,7 @@ _Constant buffering no longer works in Chrome._
 
 ###<a name="hfr_off"/>Disable HFR (60fps)
 
-HFR (High Frame Rate) streams will be disabled when possible, there are cases when this is not possible, please read https://github.com/ParticleCore/Particle/issues/435#issuecomment-279917257. Videos that offer quality options with more than 30fps will no longer list them, instead the same quality options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
+HFR (High Frame Rate) streams will be disabled when possible, there are cases when this is not possible, please read [issue #435](https://github.com/ParticleCore/Particle/issues/435#issuecomment-279917257). Videos that offer quality options with more than 30fps will no longer list them, instead the same quality options with 30fps (or less) will become available. This feature is useful for users with computers that cannot handle very well HFR streams or users with limited network capabalities, making it possible to keep watching HD content at a smaller cost. 
 
 -
 
