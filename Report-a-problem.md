@@ -4,7 +4,7 @@ Before reporting please follow the troubleshooting guide first, it contains step
 
 ## Troubleshooting
 
-- Make sure that you are using the most recent YouTube+ version. If you aren't then update it, restart the browser and see if the problem has alerady been fixed.
+- Make sure that you are using the most recent YouTube+ version. If you aren't then update it, restart the browser and see if the problem has already been fixed.
 
  - Quite often problems have already been fixed in a recent version that your browser hasn't had the time to updated YouTube+ yet. To check which version is the latest visit the latest release tracker located here: https://github.com/ParticleCore/Particle/releases/latest
 
