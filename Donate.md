@@ -1,4 +1,4 @@
-#Donate
+# Donate
 
 While no payment is necessary to use the extension any donation is welcome
 
