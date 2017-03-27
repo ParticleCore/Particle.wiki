@@ -1,4 +1,4 @@
-#Restore settings
+# Restore settings
 
 
 YouTube + v1.4.1 is now a WebExtension and as a result of this transition any previous settings need to be restored manually. For more information see the following links:  
