@@ -1,10 +1,10 @@
-##YouTube shortcuts
+## YouTube shortcuts
 The following lists represents the currently supported shortcuts for the YouTube player.  
  - `Local shortcuts` can only be used when the player is selected. These shortcuts can be used globally only if the user enables the [Player shortcuts always active](https://github.com/ParticleCore/Particle/wiki/Features#shortcuts_on) feature  
  - `Global shortcuts` can be used from anywhere in the YouTube page except when the user has an input area selected (reply area, search area, etc.)  
  - `NA` not available
 
-###Local shortcuts
+### Local shortcuts
 Keys `QWERTY`|`AZERTY`|Function
 :--|:-:|:--
 `,` || Skip one frame forward (Video must be paused)
@@ -24,7 +24,7 @@ Keys `QWERTY`|`AZERTY`|Function
 `Up arrow` || Increase volume by 5%
 `Down arrow` || Decrease volume by 5%
 
-###Global shortcuts
+### Global shortcuts
 Keys `QWERTY`|`AZERTY`|Function
 :--|:-:|:--
 `f` || Enter/exit fullscreen
