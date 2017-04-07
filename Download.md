@@ -11,6 +11,8 @@
 
 ##### [GitHub](https://github.com/ParticleCore/Particle/raw/master/src/Userscript/YouTubePlus.user.js)
 
+##### [GreasyFork](https://greasyfork.org/en/scripts/9932-youtube)
+
 ##### [OpenUserJS](https://openuserjs.org/scripts/ParticleCore/YouTube_+)
 
 ---
