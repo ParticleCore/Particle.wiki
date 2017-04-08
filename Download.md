@@ -5,7 +5,7 @@
 
 ## Chrome
 
-##### [Webstore](https://chrome.google.com/webstore/detail/youtube-plus/nkdalpbojfdilmiboaiedicdbigdabpb) (Taken down, currently [waiting for an explanation](https://productforums.google.com/forum/#!topic/chrome/X4Nogaiergk;context-place=forum/chrome))
+##### [Webstore](https://chrome.google.com/webstore/detail/youtube-plus/nkdalpbojfdilmiboaiedicdbigdabpb) (Taken down, currently [waiting for an explanation](https://productforums.google.com/forum/#!topic/chrome/X4Nogaiergk;context-place=forum/chrome), use the userscript version with the Tampermonkey extension for now)
 
 ## Userscript
 
