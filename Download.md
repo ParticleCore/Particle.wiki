@@ -16,7 +16,7 @@
 ##### [OpenUserJS](https://openuserjs.org/scripts/ParticleCore/YouTube_+)
 
 ---
-### <a name="install_addon">How to install add-on from Github
+### <a name="install_addon">Firefox - How to install add-on from Github
  - Click on the add-on link and save the add-on in your computer
  - Open Firefox and enter `about:addons` in the url bar
  - Click on the cogwheel **⚙** button next to the search bar on the top right
