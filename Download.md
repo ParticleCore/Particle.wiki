@@ -6,7 +6,7 @@
 ## Opera
 
 #### [Opera add-ons](https://addons.opera.com/extensions/details/particle/)
-
+##### [Add-on](https://github.com/ParticleCore/Particle/blob/master/dist/Particle.nex) (hosted on GitHub, outside Opera add-on store. Read the installation instructions [here](#install_opera_addon))
 
 ## Chrome
 
@@ -28,3 +28,10 @@
  - Click on the cogwheel **⚙** button next to the search bar on the top right
  - Select `Install add-on from file` and select the add-on you saved in your computer
  - Click `Install` after the add-on signature verification finishes 
+
+
+### <a name="install_opera_addon">Opera - How to install add-on from Github
+ - Click on the add-on link and save the add-on in your computer
+ - Open Opera and enter `about:extensions` in the url bar
+ - Drag the downloaded add-on and drop on that page
+ - Click `Install` when the permissions pop-up is displayed
