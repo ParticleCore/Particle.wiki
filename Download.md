@@ -3,9 +3,15 @@
 ##### [AMO store](https://addons.mozilla.org/en-US/firefox/addon/youtube-plus/)  
 ##### [Add-on](https://github.com/ParticleCore/Particle/raw/master/dist/YouTubePlus.xpi) (hosted on GitHub, outside AMO store. Read the installation instructions [here](#install_addon))
 
+## Opera
+
+#### [Opera add-ons](https://addons.opera.com/extensions/details/particle/)
+
+
 ## Chrome
 
-##### [Webstore](https://chrome.google.com/webstore/detail/youtube-plus/nkdalpbojfdilmiboaiedicdbigdabpb) (Taken down, currently [waiting for an explanation](https://github.com/ParticleCore/Particle/issues/483), use the userscript version below with the [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension for now)
+##### ~~[Webstore](https://chrome.google.com/webstore/detail/youtube-plus/nkdalpbojfdilmiboaiedicdbigdabpb)~~ Taken down and [no explanation was ever given](https://github.com/ParticleCore/Particle/issues/483).
+##### From now on use the userscript version below with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) but keep in mind that I will eventually drop support for Chrome only bugs.
 
 ## Userscript
 
