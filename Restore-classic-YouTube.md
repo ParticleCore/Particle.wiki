@@ -10,5 +10,13 @@ Or click on the 3 vertical dots button located on the top right of the YouTube p
 
 ![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material1.png)
 
+If you are signed in then click on your user account icon
+
+![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material3.png)
+
+And then click on "Restore classic YouTube"
+
+![](https://raw.githubusercontent.com/ParticleCore/Particle/gh-pages/images/material4.png)
+
 
 
