@@ -10,8 +10,7 @@
 
 ## Chrome
 
-##### ~~[Webstore](https://chrome.google.com/webstore/detail/youtube-plus/nkdalpbojfdilmiboaiedicdbigdabpb)~~ Taken down and [no explanation was ever given](https://github.com/ParticleCore/Particle/issues/483).
-##### From now on use the userscript version below with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) but keep in mind that I will eventually drop support for Chrome only bugs.
+##### From now on use the userscript version below with [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
 
 ## Userscript
 
