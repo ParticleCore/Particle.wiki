@@ -36,4 +36,5 @@ Portuguese (Brazil) | [mauriciocolli](https://github.com/mauriciocolli), [Gandin
 Russian | [Habetdin](https://github.com/Habetdin)
 Spanish (Latin America) | [Freddy Morán Jr.](https://github.com/Freddynic159)
 Turkish | [Ömer Faruk Menlik](https://github.com/ofmenlik), [Bekir Uzun](https://github.com/BekirUzun)
+Ukranian | [perdolka](https://github.com/perdolka)
 Vietnamese | [Quang Doan Dinh](https://github.com/quang881576)
