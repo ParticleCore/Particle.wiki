@@ -429,7 +429,9 @@ The video description box will automatically be expanded.
 <img title="Expand description" src="https://github.com/ParticleCore/Particle/raw/gh-pages/images/expand%20description.png" width="640" height="238">
 
 
-### <a name="blacklist_on"/>Enable blacklist
+### <a name="blacklist_on"/>Enable blacklist  
+
+**Warning**: YouTube changes prevents blacklist from working on related videos section, read more about it here https://github.com/ParticleCore/Particle/releases/tag/1.9.4
 
 A new button will appear whenever you move your mouse over video thumbnails. Clicking on it will add the video author to your blacklist which will be used to block all videos from that author. You can edit your list and remove individual channels or usernames via the `x` button that appears whenever you move over their name in the blacklist. You can also click on the usernames to open the specific channel.  
 
