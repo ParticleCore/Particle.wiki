@@ -27,7 +27,7 @@ Chinese (Taiwan) | [aee1027](https://github.com/aee1027), [fireattack](https://g
 Dutch | [Nhoise](https://github.com/Nhoise), [Nils](https://github.com/noodle-)
 English (US) | [YFdyh000](https://github.com/yfdyh000)
 French | [Nathan](https://github.com/Tmnath)
-German | [dhet](https://github.com/dhet)
+German | [dhet](https://github.com/dhet), [Christian Heinrichs](https://github.com/christianheinrichs)
 Hungarian | [Hallgató Zádor](https://github.com/zhallgato)
 Italian | [Patrick Gazzola](https://github.com/gzz93)
 Japanese | [tomo11425](https://github.com/tomo11425)
